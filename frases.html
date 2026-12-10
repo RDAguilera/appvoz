@@ -135,56 +135,6 @@
   <!--</div>-->
 
   <script>
-    // Utilidad para obtener la voz seleccionada por voiceURI
-    function getVozPorURI(uri) {
-      const voices = window.speechSynthesis.getVoices();
-      return voices.find(v => v.voiceURI === uri) || voices.find(v => v.lang.startsWith('es')) || voices[0];
-    }
-    function hablar(texto) {
-      // Si todo el texto está en mayúsculas (sin contar caracteres no alfabéticos), lo pasamos a minúsculas
-      if (texto === texto.toUpperCase() && /[a-záéíóúñü]/i.test(texto)) {
-        texto = texto.toLowerCase();
-      }
-      const vozURI = localStorage.getItem('voz-preferencia-uri');
-      const synth = window.speechSynthesis;
-      function speakWithVoice() {
-        const vozElegida = vozURI ? getVozPorURI(vozURI) : (synth.getVoices().find(v => v.lang.startsWith('es')) || synth.getVoices()[0]);
-        const mensaje = new SpeechSynthesisUtterance(texto);
-        mensaje.lang = 'es-AR';
-        if (vozElegida) mensaje.voice = vozElegida;
-        synth.cancel(); // corta la frase anterior para no encolar voces
-        synth.speak(mensaje);
-      }
-      if (synth.getVoices().length === 0) {
-        synth.addEventListener('voiceschanged', function handler() {
-          speakWithVoice();
-          synth.removeEventListener('voiceschanged', handler);
-        });
-      } else {
-        speakWithVoice();
-      }
-    }
-    // --- Ajustes de usuario: voz, género y nombre ---
-    function renderizarVoces() {
-      const voices = window.speechSynthesis.getVoices().filter(v => v.lang.startsWith('es'));
-      const lista = document.getElementById('lista-voces');
-      if (!lista) return;
-      lista.innerHTML = '';
-      const vozURISeleccionada = localStorage.getItem('voz-preferencia-uri');
-      voices.forEach(voz => {
-        let genero = 'Desconocido';
-        const nombre = voz.name.toLowerCase();
-        if (nombre.includes('female') || nombre.includes('mujer') || nombre.includes('paulina') || nombre.includes('soledad')) genero = 'Femenina';
-        else if (nombre.includes('male') || nombre.includes('hombre') || nombre.includes('miguel') || nombre.includes('jorge')) genero = 'Masculina';
-        else if (voz.gender) genero = voz.gender === 'female' ? 'Femenina' : (voz.gender === 'male' ? 'Masculina' : 'Desconocido');
-        lista.innerHTML += `
-        <label class="flex items-center gap-2 cursor-pointer">
-          <input type="radio" name="voz" value="${voz.voiceURI}" class="accent-blue-500" ${voz.voiceURI === vozURISeleccionada ? 'checked' : ''} />
-          <span>${voz.name} <span class="text-xs text-gray-500">(${genero})</span></span>
-        </label>
-      `;
-      });
-    }
     document.addEventListener("DOMContentLoaded", () => {
       // Datos de frases (Fuente: FASES_FUENTES.TXT)
       const frasesData = {
@@ -393,47 +343,6 @@
       const inputNombre = document.getElementById('nombre-usuario');
       const listaVoces = document.getElementById('lista-voces');
 
-      // Asegura que los elementos existen antes de asignar eventos
-      if (btnAjustes && modalAjustes && cerrarAjustes && formAjustes && inputNombre && listaVoces) {
-        btnAjustes.addEventListener('click', () => {
-          renderizarVoces();
-          inputNombre.value = localStorage.getItem('nombre-usuario') || '';
-          const genero = localStorage.getItem('genero-seleccionado') || 'masculino';
-          const radioGenero = document.querySelector(`input[name="genero-ajustes"][value="${genero}"]`);
-          if (radioGenero) radioGenero.checked = true;
-          modalAjustes.classList.remove('hidden');
-          modalAjustes.classList.add('flex');
-        });
-
-        cerrarAjustes.addEventListener('click', () => {
-          modalAjustes.classList.add('hidden');
-          modalAjustes.classList.remove('flex');
-        });
-
-        formAjustes.addEventListener('submit', function (e) {
-          e.preventDefault();
-          const nombre = inputNombre.value.trim();
-          localStorage.setItem('nombre-usuario', nombre);
-          const genero = document.querySelector('input[name="genero-ajustes"]:checked').value;
-          localStorage.setItem('genero-seleccionado', genero);
-          const voz = document.querySelector('input[name="voz"]:checked');
-          if (voz) {
-            localStorage.setItem('voz-preferencia-uri', voz.value);
-          }
-          modalAjustes.classList.add('hidden');
-        });
-
-        listaVoces.addEventListener('change', (e) => {
-          if (e.target.name === 'voz') {
-            localStorage.setItem('voz-preferencia-uri', e.target.value);
-            hablar('Esta es una voz de ejemplo.');
-          }
-        });
-
-        window.speechSynthesis.onvoiceschanged = () => {
-          if (!modalAjustes.classList.contains('hidden')) renderizarVoces();
-        };
-      }
     });
   </script>
 </body>
