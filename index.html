@@ -13,9 +13,8 @@
   <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Round" rel="stylesheet" />
   <title>Texto a Voz</title>
   <link href="data:image/x-icon;base64," rel="icon" type="image/x-icon" />
-  <link rel="manifest" href="manifest.json">
   <meta name="theme-color" content="#b2d0e5" />
-  <link rel="stylesheet" href="output.css">
+  <script type="module" src="/src/main.ts"></script>
   <!--<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>-->
   <style>
     body {
@@ -49,6 +48,7 @@
       }
     }
   </style>
+</head>
 
 <body class="bg-slate-50 font-sans">
   <!--<div class="relative flex size-full min-h-screen flex-col bg-white group/design-root" style='font-family: Lexend, "Noto Sans", sans-serif;'>-->
@@ -1084,18 +1084,6 @@
   </div>
 
   <script>
-    // Registro del service worker para PWA
-    if ('serviceWorker' in navigator) {
-      window.addEventListener('load', function () {
-        navigator.serviceWorker.register('service-worker.js').then(function (registration) {
-          // Registro exitoso
-        }, function (err) {
-          // Error en el registro
-          console.warn('ServiceWorker registration failed:', err);
-        });
-      });
-    }
-
     function getVozPorURI(uri) {
       const voices = window.speechSynthesis.getVoices();
       return voices.find(v => v.voiceURI === uri) || voices.find(v => v.lang.startsWith('es')) || voices[0];

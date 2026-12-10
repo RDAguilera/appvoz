@@ -2,7 +2,8 @@
 module.exports = {
   content: [
     "./*.html",
-    "./carson/*.html"
+    "./carson/*.html",
+    "./src/**/*.{ts,js}"
   ],
   theme: {
     extend: {},

@@ -1,5 +1,7 @@
-# Dependencias
+# Dependencias y resultado del build
 node_modules/
+dist/
+dev-dist/
 
 # Copias de respaldo y archivos viejos (no son parte de la app publicada)
 *.rar
