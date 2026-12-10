@@ -3,12 +3,15 @@ import './estilos.css';
 import { registerSW } from 'virtual:pwa-register';
 import { crearMensaje, detener, hablar } from './voz/motor';
 import { iniciarAjustes } from './voz/ajustes';
+import { iniciarTableros } from './tableros';
 
 // Puente para los scripts que siguen dentro de cada HTML (ver globales.d.ts).
 window.hablar = hablar;
 window.detenerVoz = detener;
 window.crearMensajeDeVoz = (texto: string) => crearMensaje(texto);
 
+// Primero los tableros: los scripts de cada página buscan sus botones al cargar.
+iniciarTableros();
 iniciarAjustes();
 
 // Registra el service worker (Workbox). Con registerType "autoUpdate", cuando hay una
