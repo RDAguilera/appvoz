@@ -1,0 +1,566 @@
+{
+  "id": "carson",
+  "titulo": "Instituto Carson",
+  "estilo": "carson",
+  "secciones": [
+    {
+      "id": "palabras",
+      "titulo": "PALABRAS PARA FRASES",
+      "color": "indigo",
+      "icono": {
+        "material": "chat"
+      },
+      "disposicion": "fluida",
+      "tamano": 8,
+      "pictogramas": [
+        {
+          "texto": "ESTOY",
+          "icono": "person"
+        },
+        {
+          "texto": "A",
+          "soloTexto": true
+        },
+        {
+          "texto": "CON",
+          "icono": "group"
+        },
+        {
+          "texto": "Y",
+          "soloTexto": true
+        },
+        {
+          "texto": "DE",
+          "soloTexto": true
+        },
+        {
+          "texto": "UN",
+          "soloTexto": true
+        },
+        {
+          "texto": "UNA",
+          "soloTexto": true
+        },
+        {
+          "texto": "MI",
+          "soloTexto": true
+        },
+        {
+          "texto": "MUCHO",
+          "imagen": "img/mucho.png"
+        },
+        {
+          "texto": "POCO",
+          "imagen": "img/poco.png"
+        },
+        {
+          "texto": "MÁS",
+          "icono": "add"
+        },
+        {
+          "texto": "SÍ",
+          "imagen": "img/respuestas/sí.png"
+        },
+        {
+          "texto": "NO",
+          "imagen": "img/respuestas/no.png"
+        },
+        {
+          "texto": "?",
+          "soloTexto": true
+        }
+      ]
+    },
+    {
+      "id": "tiempo",
+      "titulo": "TIEMPO",
+      "color": "violeta",
+      "icono": {
+        "material": "schedule"
+      },
+      "disposicion": "fluida",
+      "tamano": 16,
+      "pictogramas": [
+        {
+          "texto": "HOY",
+          "imagen": "img/hoy.png"
+        },
+        {
+          "texto": "MAÑANA",
+          "imagen": "img/mañana.png"
+        },
+        {
+          "texto": "AYER",
+          "imagen": "img/ayer.png"
+        },
+        {
+          "texto": "AHORA",
+          "imagen": "img/ahora.png"
+        },
+        {
+          "texto": "DESPUÉS",
+          "imagen": "img/después.png"
+        }
+      ]
+    },
+    {
+      "id": "personas",
+      "titulo": "PERSONAS Y FAMILIA",
+      "color": "azul",
+      "icono": {
+        "imagen": "img/familiares/familia.png"
+      },
+      "disposicion": "fluida",
+      "tamano": 16,
+      "pictogramas": [
+        {
+          "texto": "YO",
+          "imagen": "img/familiares/yo.png"
+        },
+        {
+          "texto": "TÚ",
+          "imagen": "img/familiares/tú.png"
+        },
+        {
+          "texto": "ÉL",
+          "imagen": "img/familiares/él.png"
+        },
+        {
+          "texto": "ELLA",
+          "imagen": "img/familiares/ella.png"
+        },
+        {
+          "texto": "MAMÁ",
+          "imagen": "img/familiares/mamá.png"
+        },
+        {
+          "texto": "PAPÁ",
+          "imagen": "img/familiares/papá.png"
+        }
+      ]
+    },
+    {
+      "id": "acciones",
+      "titulo": "ACCIONES",
+      "color": "verde",
+      "icono": {
+        "imagen": "img/ir.png"
+      },
+      "disposicion": "cuadricula-4",
+      "tamano": 16,
+      "pictogramas": [
+        {
+          "texto": "IR",
+          "imagen": "img/ir.png"
+        },
+        {
+          "texto": "QUIERO",
+          "imagen": "img/yo quiero.png"
+        },
+        {
+          "texto": "NO QUIERO",
+          "imagen": "img/yo no quiero.png"
+        },
+        {
+          "texto": "JUGAR",
+          "imagen": "img/acciones/jugar.png"
+        },
+        {
+          "texto": "COMER",
+          "imagen": "img/necesidades/comer.png"
+        },
+        {
+          "texto": "DORMIR",
+          "imagen": "img/acciones/dormir.png"
+        },
+        {
+          "texto": "ESTUDIAR",
+          "imagen": "img/acciones/estudiar.png"
+        },
+        {
+          "texto": "PINTAR",
+          "imagen": "img/pintar.png"
+        },
+        {
+          "texto": "ESPERAR",
+          "imagen": "img/esperar.png"
+        }
+      ]
+    },
+    {
+      "id": "emociones",
+      "titulo": "EMOCIONES",
+      "color": "naranja",
+      "icono": {
+        "imagen": "img/emociones/alegre.png"
+      },
+      "disposicion": "cuadricula-4",
+      "tamano": 16,
+      "pictogramas": [
+        {
+          "texto": "ALEGRE",
+          "imagen": "img/emociones/alegre.png"
+        },
+        {
+          "texto": "TRISTE",
+          "imagen": "img/emociones/triste.png"
+        },
+        {
+          "texto": "ENOJADO",
+          "imagen": "img/emociones/enfadado.png"
+        },
+        {
+          "texto": "SORPRENDIDO",
+          "imagen": "img/emociones/sorprendido.png"
+        },
+        {
+          "texto": "ASUSTADO",
+          "imagen": "img/emociones/asustado.png"
+        },
+        {
+          "texto": "DESANIMADO",
+          "imagen": "img/emociones/desanimado.png"
+        },
+        {
+          "texto": "ABURRIDO",
+          "imagen": "img/emociones/aburrido.png"
+        },
+        {
+          "texto": "DIVERTIDO",
+          "imagen": "img/emociones/divertido.png"
+        },
+        {
+          "texto": "CANSADO",
+          "imagen": "img/emociones/cansado.png"
+        },
+        {
+          "texto": "CONTENTO",
+          "imagen": "img/emociones/contento.png"
+        }
+      ]
+    },
+    {
+      "id": "saludos",
+      "titulo": "SALUDOS Y SOCIAL",
+      "color": "indigo",
+      "icono": {
+        "imagen": "img/saludos/saludo.png",
+        "alt": "SALUDOS"
+      },
+      "disposicion": "cuadricula-4",
+      "tamano": 16,
+      "pictogramas": [
+        {
+          "texto": "HOLA",
+          "imagen": "img/saludos/hola.png"
+        },
+        {
+          "texto": "BUEN DÍA",
+          "imagen": "img/saludos/buenos días.png"
+        },
+        {
+          "texto": "BUENAS TARDES",
+          "imagen": "img/saludos/buenas tardes.png"
+        },
+        {
+          "texto": "CHAU",
+          "imagen": "img/saludos/adiós.png"
+        },
+        {
+          "texto": "POR FAVOR",
+          "imagen": "img/por favor.png"
+        },
+        {
+          "texto": "GRACIAS",
+          "imagen": "img/respuestas/gracias.png"
+        }
+      ]
+    },
+    {
+      "id": "espacios",
+      "titulo": "ESPACIOS ESCOLARES",
+      "color": "indigo",
+      "icono": {
+        "imagen": "img/espacios_escuela/espacios.png",
+        "alt": "ESPACIOS"
+      },
+      "disposicion": "cuadricula-4",
+      "tamano": 16,
+      "pictogramas": [
+        {
+          "texto": "ESCUELA",
+          "imagen": "img/escuela.png"
+        },
+        {
+          "texto": "AULA",
+          "imagen": "img/espacios_escuela/aula.png"
+        },
+        {
+          "texto": "BAÑO",
+          "imagen": "img/espacios_escuela/baños.png"
+        },
+        {
+          "texto": "PATIO",
+          "imagen": "img/escuela/recreo.png"
+        },
+        {
+          "texto": "BIBLIOTECA",
+          "imagen": "img/espacios_escuela/biblioteca.png"
+        },
+        {
+          "texto": "DIRECCIÓN",
+          "imagen": "img/espacios_escuela/dirección.png"
+        }
+      ]
+    },
+    {
+      "id": "materiales",
+      "titulo": "MATERIALES/ASIGNATURAS",
+      "color": "indigo",
+      "icono": {
+        "imagen": "img/escuela/material escolar.png",
+        "alt": "MATERIALES"
+      },
+      "disposicion": "cuadricula-4",
+      "tamano": 16,
+      "pictogramas": [
+        {
+          "texto": "LIBRO",
+          "imagen": "img/escuela/libro.png"
+        },
+        {
+          "texto": "CUADERNO",
+          "imagen": "img/escuela/cuaderno.png"
+        },
+        {
+          "texto": "LÁPIZ",
+          "imagen": "img/escuela/lápiz.png"
+        },
+        {
+          "texto": "CRAYONES",
+          "imagen": "img/escuela/pinturas.png"
+        },
+        {
+          "texto": "LAPICERA",
+          "imagen": "img/escuela/bolígrafo.png"
+        },
+        {
+          "texto": "HOJAS",
+          "imagen": "img/escuela/papeles.png"
+        },
+        {
+          "texto": "SACAPUNTAS",
+          "imagen": "img/escuela/sacapuntas.png"
+        },
+        {
+          "texto": "MESA",
+          "imagen": "img/escuela/mesa de colegio.png"
+        },
+        {
+          "texto": "SILLA",
+          "imagen": "img/escuela/silla de colegio.png"
+        },
+        {
+          "texto": "PIZARRÓN",
+          "imagen": "img/escuela/pizarrón.png"
+        },
+        {
+          "texto": "CARPETA",
+          "imagen": "img/escuela/carpeta con anillos.png"
+        },
+        {
+          "texto": "BORRADOR",
+          "imagen": "img/escuela/borrador.png"
+        },
+        {
+          "texto": "REGLA",
+          "imagen": "img/escuela/regla.png"
+        },
+        {
+          "texto": "ESCUADRA",
+          "imagen": "img/escuela/escuadra.png"
+        },
+        {
+          "texto": "RÓTULO",
+          "imagen": "img/escuela/etiqueta.png"
+        },
+        {
+          "texto": "TIZA",
+          "imagen": "img/escuela/tiza.png"
+        },
+        {
+          "texto": "RESALTADOR",
+          "imagen": "img/escuela/rotulador.png"
+        },
+        {
+          "texto": "PLASTILINA",
+          "imagen": "img/escuela/plastilina.png"
+        },
+        {
+          "texto": "TIJERA",
+          "imagen": "img/escuela/tijeras.png"
+        },
+        {
+          "texto": "PLASTICOLA",
+          "imagen": "img/escuela/cola.png"
+        },
+        {
+          "texto": "GOMA",
+          "imagen": "img/escuela/goma.png"
+        },
+        {
+          "texto": "TÉMPERA",
+          "imagen": "img/escuela/témperas.png"
+        },
+        {
+          "texto": "PINTURA",
+          "imagen": "img/escuela/pintura.png"
+        },
+        {
+          "texto": "PINCEL",
+          "imagen": "img/escuela/pincel.png"
+        },
+        {
+          "texto": "CARTULINA",
+          "imagen": "img/escuela/cartulina.png"
+        },
+        {
+          "texto": "PAPEL",
+          "imagen": "img/escuela/papel.png"
+        },
+        {
+          "texto": "CARTUCHERA",
+          "imagen": "img/escuela/cartuchera.png"
+        },
+        {
+          "texto": "MOCHILA",
+          "imagen": "img/escuela/mochila.png"
+        },
+        {
+          "texto": "CUENTO",
+          "imagen": "img/escuela/cuento.png"
+        },
+        {
+          "texto": "MATEMÁTICA",
+          "imagen": "img/escuela/clase de matemáticas.png"
+        },
+        {
+          "texto": "LENGUA",
+          "imagen": "img/escuela/clase de lengua y literatura.png"
+        },
+        {
+          "texto": "CIENCIAS SOCIALES",
+          "imagen": "img/escuela/ciencias sociales.png"
+        },
+        {
+          "texto": "CIENCIAS NATURALES",
+          "imagen": "img/escuela/naturales.png"
+        },
+        {
+          "texto": "MÚSICA",
+          "imagen": "img/escuela/clase de música.png"
+        },
+        {
+          "texto": "EDUCACIÓN FÍSICA",
+          "etiqueta": "ED. FÍSICA",
+          "imagen": "img/escuela/educación física.png"
+        },
+        {
+          "texto": "ARTE",
+          "imagen": "img/escuela/arte.png"
+        },
+        {
+          "texto": "TECNOLOGÍA",
+          "imagen": "img/escuela/clase de tecnología.png"
+        },
+        {
+          "texto": "INGLÉS",
+          "imagen": "img/escuela/inglés.png"
+        },
+        {
+          "texto": "RECREO",
+          "imagen": "img/escuela/recreo_hamaca.png"
+        },
+        {
+          "texto": "YO SOY",
+          "imagen": "img/escuela/yoga.png"
+        },
+        {
+          "texto": "PROYECTO",
+          "imagen": "img/escuela/proyecto.png"
+        },
+        {
+          "texto": "EFEMÉRIDES",
+          "imagen": "img/escuela/calendario.png"
+        },
+        {
+          "texto": "GEOMETRÍA",
+          "imagen": "img/escuela/clase de geometría.png"
+        },
+        {
+          "texto": "SUSTENTABILIDAD",
+          "imagen": "img/escuela/huerta.png"
+        }
+      ]
+    },
+    {
+      "id": "personal",
+      "titulo": "PERSONAL ESCOLAR",
+      "color": "indigo",
+      "icono": {
+        "imagen": "img/personal_escuela/personas.png",
+        "alt": "PERSONAL"
+      },
+      "disposicion": "cuadricula-4",
+      "tamano": 16,
+      "pictogramas": [
+        {
+          "texto": "SEÑO",
+          "imagen": "img/personal_escuela/maestra.png"
+        },
+        {
+          "texto": "PROFE",
+          "imagen": "img/personal_escuela/profesor.png"
+        },
+        {
+          "texto": "DIRECTORA",
+          "imagen": "img/personal_escuela/directora.png"
+        },
+        {
+          "texto": "PORTERA",
+          "imagen": "img/personal_escuela/maestranza.png"
+        }
+      ]
+    },
+    {
+      "id": "necesidades",
+      "titulo": "ASISTENCIA / NECESIDADES",
+      "color": "indigo",
+      "icono": {
+        "imagen": "img/necesidades/necesidades.png",
+        "alt": "NECESIDADES"
+      },
+      "disposicion": "cuadricula-4",
+      "tamano": 16,
+      "pictogramas": [
+        {
+          "texto": "NECESITO IR AL BAÑO",
+          "etiqueta": "IR AL BAÑO",
+          "imagen": "img/necesidades/baños.png"
+        },
+        {
+          "texto": "AGUA",
+          "imagen": "img/necesidades/beber_agua.png"
+        },
+        {
+          "texto": "AYUDA",
+          "imagen": "img/necesidades/ayuda.png"
+        },
+        {
+          "texto": "TENGO FRÍO",
+          "imagen": "img/necesidades/tener frío.png"
+        }
+      ]
+    }
+  ]
+}

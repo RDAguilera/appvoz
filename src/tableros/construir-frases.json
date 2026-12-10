@@ -1,0 +1,701 @@
+{
+  "id": "construir-frases",
+  "titulo": "Construir frases",
+  "estilo": "construir",
+  "secciones": [
+    {
+      "id": "palabras-para-frases",
+      "titulo": "Palabras para frases",
+      "color": "indigo",
+      "disposicion": "fluida",
+      "pictogramas": [
+        {
+          "texto": "ESTOY",
+          "icono": "person"
+        },
+        {
+          "texto": ",",
+          "soloTexto": true
+        },
+        {
+          "texto": "¿",
+          "soloTexto": true
+        },
+        {
+          "texto": "?",
+          "soloTexto": true
+        },
+        {
+          "texto": "A",
+          "soloTexto": true
+        },
+        {
+          "texto": "CON",
+          "icono": "group"
+        },
+        {
+          "texto": "Y",
+          "soloTexto": true
+        },
+        {
+          "texto": "DE",
+          "soloTexto": true
+        },
+        {
+          "texto": "UN",
+          "soloTexto": true
+        },
+        {
+          "texto": "UNA",
+          "soloTexto": true
+        },
+        {
+          "texto": "AL",
+          "soloTexto": true
+        },
+        {
+          "texto": "MI",
+          "soloTexto": true
+        },
+        {
+          "texto": "MÁS",
+          "icono": "add"
+        },
+        {
+          "texto": "MUY",
+          "soloTexto": true
+        }
+      ]
+    },
+    {
+      "id": "tiempo",
+      "titulo": "Tiempo",
+      "color": "violeta",
+      "disposicion": "fluida",
+      "tamano": 16,
+      "pictogramas": [
+        {
+          "texto": "HOY",
+          "imagen": "img/hoy.png"
+        },
+        {
+          "texto": "MAÑANA",
+          "imagen": "img/mañana.png"
+        },
+        {
+          "texto": "AYER",
+          "imagen": "img/ayer.png"
+        },
+        {
+          "texto": "AHORA",
+          "imagen": "img/ahora.png"
+        },
+        {
+          "texto": "DESPUÉS",
+          "imagen": "img/después.png"
+        },
+        {
+          "texto": "ANTES DE AYER",
+          "imagen": "img/antes de ayer.png",
+          "tamanoTexto": "chico"
+        }
+      ]
+    },
+    {
+      "id": "personas-y-familia",
+      "titulo": "Personas y Familia",
+      "color": "azul",
+      "disposicion": "fluida",
+      "tamano": 16,
+      "pictogramas": [
+        {
+          "texto": "YO",
+          "imagen": "img/familiares/yo.png"
+        },
+        {
+          "texto": "TÚ",
+          "imagen": "img/familiares/tú.png"
+        },
+        {
+          "texto": "ÉL",
+          "imagen": "img/familiares/él.png"
+        },
+        {
+          "texto": "ELLA",
+          "imagen": "img/familiares/ella.png"
+        },
+        {
+          "texto": "ELLAS",
+          "imagen": "img/familiares/ellas.png"
+        },
+        {
+          "texto": "ELLOS",
+          "imagen": "img/familiares/ellos.png"
+        },
+        {
+          "texto": "NOSOTRAS",
+          "imagen": "img/familiares/nosotras.png"
+        },
+        {
+          "texto": "NOSOTROS",
+          "imagen": "img/familiares/nosotros.png"
+        },
+        {
+          "texto": "FAMILIA",
+          "imagen": "img/familiares/familia.png"
+        },
+        {
+          "texto": "MAMÁ",
+          "imagen": "img/familiares/mamá.png"
+        },
+        {
+          "texto": "PAPÁ",
+          "imagen": "img/familiares/papá.png"
+        },
+        {
+          "texto": "HERMANA",
+          "imagen": "img/familiares/hermana.png"
+        },
+        {
+          "texto": "HERMANO",
+          "imagen": "img/familiares/hermano.png"
+        },
+        {
+          "texto": "ABUELOS",
+          "imagen": "img/familiares/abuelos.png"
+        },
+        {
+          "texto": "ABUELA",
+          "imagen": "img/familiares/abuela.png"
+        },
+        {
+          "texto": "ABUELO",
+          "imagen": "img/familiares/abuelo.png"
+        },
+        {
+          "texto": "TÍA",
+          "imagen": "img/familiares/tía.png"
+        },
+        {
+          "texto": "TÍO",
+          "imagen": "img/familiares/tío.png"
+        },
+        {
+          "texto": "PRIMA",
+          "imagen": "img/familiares/prima.png"
+        },
+        {
+          "texto": "PRIMO",
+          "imagen": "img/familiares/primo.png"
+        },
+        {
+          "texto": "PERSONA",
+          "imagen": "img/familiares/persona.png"
+        }
+      ]
+    },
+    {
+      "id": "acciones",
+      "titulo": "Acciones",
+      "color": "verde",
+      "disposicion": "cuadricula-4",
+      "tamano": 16,
+      "pictogramas": [
+        {
+          "texto": "IR",
+          "imagen": "img/ir.png"
+        },
+        {
+          "texto": "QUIERO",
+          "imagen": "img/yo quiero.png"
+        },
+        {
+          "texto": "NO QUIERO",
+          "imagen": "img/yo no quiero.png"
+        },
+        {
+          "texto": "QUIERO MÁS",
+          "imagen": "img/quiero más.png"
+        },
+        {
+          "texto": "COMPRAR",
+          "imagen": "img/comprar.png"
+        },
+        {
+          "texto": "JUGAR",
+          "imagen": "img/acciones/jugar.png"
+        },
+        {
+          "texto": "COMER",
+          "imagen": "img/necesidades/comer.png"
+        },
+        {
+          "texto": "DORMIR",
+          "imagen": "img/acciones/dormir.png"
+        },
+        {
+          "texto": "ESTUDIAR",
+          "imagen": "img/acciones/estudiar.png"
+        },
+        {
+          "texto": "PINTAR",
+          "imagen": "img/pintar.png"
+        },
+        {
+          "texto": "SALTAR",
+          "imagen": "img/saltar.png"
+        },
+        {
+          "texto": "ESPERAR",
+          "imagen": "img/esperar.png"
+        },
+        {
+          "texto": "SUBIR",
+          "imagen": "img/subir.png"
+        },
+        {
+          "texto": "BAJAR",
+          "imagen": "img/bajar.png"
+        }
+      ]
+    },
+    {
+      "id": "cantidad-y-varios",
+      "titulo": "Cantidad y Varios",
+      "color": "turquesa",
+      "disposicion": "fluida",
+      "tamano": 16,
+      "pictogramas": [
+        {
+          "texto": "MUCHO",
+          "imagen": "img/mucho.png"
+        },
+        {
+          "texto": "POCO",
+          "imagen": "img/poco.png"
+        },
+        {
+          "texto": "QUÉ",
+          "icono": "help"
+        },
+        {
+          "texto": "DÓNDE",
+          "icono": "place"
+        }
+      ]
+    },
+    {
+      "id": "social",
+      "titulo": "Social",
+      "color": "amarillo",
+      "disposicion": "fluida",
+      "tamano": 16,
+      "pictogramas": [
+        {
+          "texto": "HOLA",
+          "imagen": "img/saludos/hola.png"
+        },
+        {
+          "texto": "CÓMO ESTÁS",
+          "imagen": "img/cómo estás.png",
+          "tamanoTexto": "chico"
+        },
+        {
+          "texto": "SÍ",
+          "imagen": "img/respuestas/sí.png",
+          "tamanoTexto": "mediano"
+        },
+        {
+          "texto": "NO",
+          "imagen": "img/respuestas/no.png",
+          "tamanoTexto": "mediano"
+        },
+        {
+          "texto": "POR FAVOR",
+          "imagen": "img/por favor.png",
+          "tamanoTexto": "chico"
+        },
+        {
+          "texto": "GRACIAS",
+          "imagen": "img/respuestas/gracias.png"
+        }
+      ]
+    },
+    {
+      "id": "lugares",
+      "titulo": "Lugares",
+      "color": "indigo",
+      "disposicion": "fluida",
+      "tamano": 16,
+      "pictogramas": [
+        {
+          "texto": "CASA",
+          "imagen": "img/casa.png"
+        },
+        {
+          "texto": "ESCUELA",
+          "imagen": "img/escuela.png"
+        },
+        {
+          "texto": "BAÑO",
+          "imagen": "img/necesidades/baños.png"
+        },
+        {
+          "texto": "CINE",
+          "imagen": "img/cine.png"
+        }
+      ]
+    },
+    {
+      "id": "emociones",
+      "titulo": "Emociones",
+      "color": "naranja",
+      "disposicion": "cuadricula-4",
+      "tamano": 16,
+      "pictogramas": [
+        {
+          "texto": "ALEGRE",
+          "imagen": "img/emociones/alegre.png"
+        },
+        {
+          "texto": "TRISTE",
+          "imagen": "img/emociones/triste.png"
+        },
+        {
+          "texto": "ENOJADO",
+          "imagen": "img/emociones/enfadado.png"
+        },
+        {
+          "texto": "SORPRENDIDO",
+          "imagen": "img/emociones/sorprendido.png"
+        },
+        {
+          "texto": "ASUSTADO",
+          "imagen": "img/emociones/asustado.png"
+        },
+        {
+          "texto": "DESANIMADO",
+          "imagen": "img/emociones/desanimado.png"
+        },
+        {
+          "texto": "ABURRIDO",
+          "imagen": "img/emociones/aburrido.png"
+        },
+        {
+          "texto": "DIVERTIDO",
+          "imagen": "img/emociones/divertido.png"
+        },
+        {
+          "texto": "ENAMORADO",
+          "imagen": "img/emociones/enamorado.png"
+        },
+        {
+          "texto": "CANSADO",
+          "imagen": "img/emociones/cansado.png"
+        },
+        {
+          "texto": "AVERGONZADO",
+          "imagen": "img/emociones/avergonzado.png"
+        },
+        {
+          "texto": "CONTENTO",
+          "imagen": "img/emociones/contento.png"
+        },
+        {
+          "texto": "HAMBRE",
+          "imagen": "img/necesidades/hambre.png"
+        }
+      ]
+    },
+    {
+      "id": "actividades",
+      "titulo": "Actividades",
+      "color": "celeste",
+      "disposicion": "cuadricula-4",
+      "tamano": 16,
+      "pictogramas": [
+        {
+          "texto": "DEPORTES",
+          "imagen": "img/deportes.png"
+        },
+        {
+          "texto": "MÚSICA",
+          "imagen": "img/música.png"
+        },
+        {
+          "texto": "ARTE",
+          "imagen": "img/escuela/arte.png"
+        }
+      ]
+    },
+    {
+      "id": "indumentaria",
+      "titulo": "Indumentaria",
+      "color": "rosa",
+      "disposicion": "cuadricula-4",
+      "tamano": 16,
+      "pictogramas": [
+        {
+          "texto": "CAMISA",
+          "imagen": "img/indumentaria/camisa.png"
+        },
+        {
+          "texto": "PANTALÓN",
+          "imagen": "img/indumentaria/vaqueros.png"
+        },
+        {
+          "texto": "ZAPATOS",
+          "imagen": "img/indumentaria/zapatos.png"
+        },
+        {
+          "texto": "REMERA",
+          "imagen": "img/indumentaria/remera.png"
+        },
+        {
+          "texto": "CAMISA CORTA",
+          "imagen": "img/indumentaria/camisa-manga-corta.png"
+        },
+        {
+          "texto": "CHOMBA",
+          "imagen": "img/indumentaria/camisa-polo.png"
+        },
+        {
+          "texto": "CAMISETA",
+          "imagen": "img/indumentaria/camiseta-dama.png"
+        },
+        {
+          "texto": "MUSCULOSA",
+          "imagen": "img/indumentaria/camiseta-sin-mangas.png"
+        },
+        {
+          "texto": "CALZA",
+          "imagen": "img/indumentaria/calsa-dama.png"
+        },
+        {
+          "texto": "PANTALÓN AJUSTADO",
+          "etiqueta": "PANTALÓN AJUS.",
+          "imagen": "img/indumentaria/pantalones-ajustados.png"
+        },
+        {
+          "texto": "CAMISETA DE FÚTBOL",
+          "etiqueta": "CAMISETA FÚTBOL",
+          "imagen": "img/indumentaria/camiseta-de-futbol.png"
+        },
+        {
+          "texto": "VESTIDO",
+          "imagen": "img/indumentaria/vestido.png",
+          "imagenAlternativa": "img/indumentaria/indumentaria.png"
+        },
+        {
+          "texto": "POLLERA",
+          "imagen": "img/indumentaria/pollera.png",
+          "imagenAlternativa": "img/indumentaria/indumentaria.png"
+        },
+        {
+          "texto": "ABRIGO",
+          "imagen": "img/indumentaria/abrigo.png",
+          "imagenAlternativa": "img/indumentaria/indumentaria.png"
+        },
+        {
+          "texto": "MEDIAS",
+          "imagen": "img/indumentaria/medias.png",
+          "imagenAlternativa": "img/indumentaria/indumentaria.png"
+        },
+        {
+          "texto": "ROPA INTERIOR",
+          "imagen": "img/indumentaria/ropa-interior.png",
+          "imagenAlternativa": "img/indumentaria/indumentaria.png"
+        },
+        {
+          "texto": "PIJAMA",
+          "imagen": "img/indumentaria/pijama.png",
+          "imagenAlternativa": "img/indumentaria/indumentaria.png"
+        },
+        {
+          "texto": "GORRA",
+          "imagen": "img/indumentaria/gorra.png",
+          "imagenAlternativa": "img/indumentaria/indumentaria.png"
+        }
+      ]
+    },
+    {
+      "id": "alimentos",
+      "titulo": "Alimentos",
+      "color": "rojo",
+      "disposicion": "cuadricula-4",
+      "tamano": 16,
+      "pictogramas": [
+        {
+          "texto": "FRUTA",
+          "imagen": "img/alimentos/fruta.png"
+        },
+        {
+          "texto": "VERDURA",
+          "imagen": "img/alimentos/verduras.png"
+        },
+        {
+          "texto": "MANZANA",
+          "imagen": "img/alimentos/manzana.png"
+        },
+        {
+          "texto": "BANANA",
+          "imagen": "img/alimentos/banana_ia_sf.png"
+        },
+        {
+          "texto": "NARANJA",
+          "imagen": "img/alimentos/naranja.png"
+        },
+        {
+          "texto": "PERA",
+          "imagen": "img/alimentos/pera.png"
+        },
+        {
+          "texto": "PAPAS FRITAS",
+          "imagen": "img/alimentos/papas-fritas.png"
+        },
+        {
+          "texto": "ENSALADA",
+          "imagen": "img/alimentos/ensalada.png",
+          "imagenAlternativa": "img/alimentos/verduras.png"
+        },
+        {
+          "texto": "CARNE",
+          "imagen": "img/alimentos/carne.png"
+        },
+        {
+          "texto": "POLLO",
+          "imagen": "img/alimentos/pollo.png"
+        },
+        {
+          "texto": "PESCADO",
+          "imagen": "img/alimentos/pescado.png"
+        },
+        {
+          "texto": "HAMBURGUESA",
+          "imagen": "img/alimentos/hamburguesa.png"
+        },
+        {
+          "texto": "PIZZA",
+          "imagen": "img/alimentos/pizza.png"
+        },
+        {
+          "texto": "PANCHO",
+          "imagen": "img/alimentos/pancho.png"
+        },
+        {
+          "texto": "SANDWICH DE POLLO",
+          "imagen": "img/alimentos/sandwich_pollo-sf.png",
+          "tamanoTexto": "chico"
+        },
+        {
+          "texto": "MILANESA",
+          "imagen": "img/alimentos/milanesa.png",
+          "imagenAlternativa": "img/alimentos/carne.png"
+        },
+        {
+          "texto": "ASADO",
+          "imagen": "img/alimentos/asado.png",
+          "imagenAlternativa": "img/alimentos/carne.png"
+        },
+        {
+          "texto": "EMPANADAS",
+          "imagen": "img/alimentos/empanadas.png",
+          "imagenAlternativa": "img/alimentos/alimentos.png"
+        },
+        {
+          "texto": "CHORIPÁN",
+          "imagen": "img/alimentos/choripan.png",
+          "imagenAlternativa": "img/alimentos/pancho.png"
+        },
+        {
+          "texto": "FIDEOS",
+          "imagen": "img/alimentos/fideos.png",
+          "imagenAlternativa": "img/alimentos/alimentos.png"
+        },
+        {
+          "texto": "ARROZ",
+          "imagen": "img/alimentos/arroz.png"
+        },
+        {
+          "texto": "LECHE",
+          "imagen": "img/alimentos/leche.png"
+        },
+        {
+          "texto": "YOGURT",
+          "imagen": "img/alimentos/yogurt.png"
+        },
+        {
+          "texto": "QUESO",
+          "imagen": "img/alimentos/queso.png"
+        },
+        {
+          "texto": "HUEVO",
+          "imagen": "img/alimentos/huevo.png"
+        },
+        {
+          "texto": "PAN",
+          "imagen": "img/alimentos/pan.png"
+        },
+        {
+          "texto": "GALLETAS",
+          "imagen": "img/alimentos/galletas.png"
+        },
+        {
+          "texto": "CEREALES",
+          "imagen": "img/alimentos/cereales.png"
+        },
+        {
+          "texto": "BARRA CEREALES",
+          "imagen": "img/alimentos/barra_cereales.png",
+          "tamanoTexto": "chico"
+        },
+        {
+          "texto": "FACTURAS",
+          "imagen": "img/alimentos/medialunas.png",
+          "imagenAlternativa": "img/alimentos/pan.png"
+        },
+        {
+          "texto": "DULCE DE LECHE",
+          "imagen": "img/alimentos/dulce_de_leche.png",
+          "imagenAlternativa": "img/alimentos/alimentos.png",
+          "tamanoTexto": "chico"
+        },
+        {
+          "texto": "MATE",
+          "imagen": "img/alimentos/mate.png",
+          "imagenAlternativa": "img/alimentos/beber.png"
+        },
+        {
+          "texto": "AGUA",
+          "imagen": "img/alimentos/agua.png"
+        },
+        {
+          "texto": "GASEOSA",
+          "imagen": "img/alimentos/gaseosa.png"
+        },
+        {
+          "texto": "LIMONADA",
+          "imagen": "img/alimentos/limonada.png"
+        },
+        {
+          "texto": "JUGO",
+          "imagen": "img/alimentos/jugo.png",
+          "imagenAlternativa": "img/alimentos/beber.png"
+        },
+        {
+          "texto": "HELADO",
+          "imagen": "img/alimentos/helado.png"
+        },
+        {
+          "texto": "BUDÍN",
+          "imagen": "img/alimentos/budin.png"
+        },
+        {
+          "texto": "ALFAJOR",
+          "imagen": "img/alimentos/alfajor.png",
+          "imagenAlternativa": "img/alimentos/galletas.png"
+        }
+      ]
+    }
+  ]
+}

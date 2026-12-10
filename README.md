@@ -23,6 +23,7 @@ npm run verificar  # avisa si alguna página usa una imagen que no existe
 | --- | --- |
 | `*.html`, `carson/` | Las páginas de la app (cada una es un punto de entrada de Vite) |
 | `src/` | Código compartido en TypeScript y estilos (`main.ts`, `estilos.css`) |
+| `src/tableros/` | Los pictogramas: un `.json` por pantalla (`comunicador`, `carson`, `construir-frases`) y el código que los dibuja |
 | `src/voz/` | Motor de voz (`motor.ts`), perfil del usuario (`perfil.ts`) y ventana de ajustes (`ajustes.ts`), con sus pruebas |
 | `public/img/` | Pictogramas e imágenes (se copian tal cual al build) |
 | `public/` | Íconos de la app y archivos fijos |
@@ -31,6 +32,24 @@ npm run verificar  # avisa si alguna página usa una imagen que no existe
 
 Para agregar un pictograma: copiá el PNG a `public/img/<categoría>/` y usalo en la página.
 No hace falta registrar nada para el modo sin conexión: el build lo incluye solo.
+
+## Agregar o cambiar pictogramas
+
+Los pictogramas ya no están escritos en el HTML: están en `src/tableros/*.json`.
+
+1. Poné la imagen en `public/img/` (por ejemplo `public/img/alimentos/sopa.png`).
+2. Abrí el JSON de la pantalla y agregá un bloque dentro de la sección que corresponda:
+   ```json
+   { "texto": "SOPA", "imagen": "img/alimentos/sopa.png" }
+   ```
+   - `texto`: lo que dice la voz. `etiqueta` (opcional): un texto más corto para el botón.
+   - `icono`: nombre de un ícono de Material Icons, para palabras sin pictograma. `soloTexto: true`: la palabra se muestra en letras grandes (A, DE, UN...).
+   - `color`, `tamano`, `alt`, `imagenAlternativa`: opcionales (ver `src/tableros/tipos.ts`).
+3. Corré `npm test` (avisa si falta algo o se repite un pictograma) y `npm run verificar` (avisa si falta una imagen).
+
+Cada página tiene un marcador `<div data-tablero="...">` que se reemplaza por las secciones del tablero.
+Ojo: ese reemplazo ocurre después de que corren los `<script>` comunes del HTML, así que esos scripts
+tienen que esperar a `DOMContentLoaded` o escuchar los clics en el documento.
 
 ## Publicación
 

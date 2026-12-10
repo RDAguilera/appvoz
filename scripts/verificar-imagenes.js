@@ -30,7 +30,31 @@ for (const pagina of paginas) {
   }
 }
 
-console.log(`${total} referencias a imágenes revisadas en ${paginas.length} páginas.`);
+// Los pictogramas de los tableros viven en src/tableros/*.json (rutas relativas a public/).
+const carpetaTableros = path.join(raiz, 'src', 'tableros');
+const tableros = fs.existsSync(carpetaTableros) ? fs.readdirSync(carpetaTableros).filter(f => f.endsWith('.json')) : [];
+function revisarRuta(ruta, archivo) {
+  total++;
+  const relativa = path.posix.normalize(ruta);
+  if (!fs.existsSync(path.join(publico, relativa))) {
+    if (!faltantes.has(relativa)) faltantes.set(relativa, new Set());
+    faltantes.get(relativa).add(archivo);
+  }
+}
+function recorrer(valor, archivo) {
+  if (Array.isArray(valor)) return valor.forEach(v => recorrer(v, archivo));
+  if (valor && typeof valor === 'object') {
+    for (const [clave, v] of Object.entries(valor)) {
+      if ((clave === 'imagen' || clave === 'imagenAlternativa') && typeof v === 'string') revisarRuta(v, archivo);
+      else recorrer(v, archivo);
+    }
+  }
+}
+for (const archivo of tableros) {
+  recorrer(JSON.parse(fs.readFileSync(path.join(carpetaTableros, archivo), 'utf8')), 'src/tableros/' + archivo);
+}
+
+console.log(`${total} referencias a imágenes revisadas en ${paginas.length} páginas y ${tableros.length} tableros.`);
 if (faltantes.size) {
   console.log(`\nReferencias a imágenes que no existen (${faltantes.size}):`);
   for (const [img, en] of faltantes) console.log(`  - ${img}  (en ${[...en].join(', ')})`);
