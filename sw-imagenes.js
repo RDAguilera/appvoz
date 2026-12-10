@@ -1,5 +1,5 @@
 // ARCHIVO GENERADO por scripts/generar-lista-imagenes.js — no editar a mano.
-// 214 imágenes usadas por las páginas de la app.
+// 221 imágenes usadas por las páginas de la app.
 self.IMAGENES_APP = [
   "./img/acciones/dormir.png",
   "./img/acciones/estudiar.png",
@@ -10,14 +10,19 @@ self.IMAGENES_APP = [
   "./img/alimentos/alfajor.png",
   "./img/alimentos/alimentos.png",
   "./img/alimentos/arroz.png",
+  "./img/alimentos/asado.png",
   "./img/alimentos/banana_ia_sf.png",
   "./img/alimentos/barra_cereales.png",
   "./img/alimentos/beber.png",
   "./img/alimentos/budin.png",
   "./img/alimentos/carne.png",
   "./img/alimentos/cereales.png",
+  "./img/alimentos/choripan.png",
   "./img/alimentos/comer.png",
+  "./img/alimentos/dulce_de_leche.png",
+  "./img/alimentos/empanadas.png",
   "./img/alimentos/ensalada.png",
+  "./img/alimentos/fideos.png",
   "./img/alimentos/fruta.png",
   "./img/alimentos/galletas.png",
   "./img/alimentos/gaseosa.png",
@@ -29,6 +34,8 @@ self.IMAGENES_APP = [
   "./img/alimentos/limonada.png",
   "./img/alimentos/manzana.png",
   "./img/alimentos/mate.png",
+  "./img/alimentos/medialunas.png",
+  "./img/alimentos/milanesa.png",
   "./img/alimentos/naranja.png",
   "./img/alimentos/pan.png",
   "./img/alimentos/pancho.png",
