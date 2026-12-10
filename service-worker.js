@@ -1,6 +1,6 @@
 importScripts('./sw-imagenes.js');
 
-const CACHE_NAME = 'appvoz-cache-v14.0';
+const CACHE_NAME = 'appvoz-cache-v14.1';
 const urlsToCache = [
   './index.html',
   './frases.html',
