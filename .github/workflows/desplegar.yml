@@ -1,6 +1,6 @@
 name: Compilar y desplegar
 
-# En cada pull request: revisa tipos, imágenes y que la app compile.
+# En cada pull request: revisa el código (lint), tipos, imágenes, pruebas y que la app compile.
 # Al unir a main: además publica la app en GitHub Pages.
 on:
   pull_request:
@@ -28,6 +28,7 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run verificar
+      - run: npm run lint
       - run: npm run tipos
       - run: npm test
       - run: npm run build

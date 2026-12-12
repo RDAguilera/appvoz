@@ -13,6 +13,7 @@ npm run dev        # servidor de desarrollo con recarga automática
 npm run build      # genera la carpeta dist/ (lo que se publica)
 npm run preview    # sirve dist/ para probar la app tal como se publica (modo offline incluido)
 npm test           # pruebas automáticas (Vitest)
+npm run lint       # ESLint: revisa errores y malas costumbres en el código
 npm run tipos      # revisa los tipos de TypeScript
 npm run verificar  # avisa si alguna página usa una imagen que no existe
 ```
