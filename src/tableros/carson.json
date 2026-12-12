@@ -47,11 +47,11 @@
         },
         {
           "texto": "MUCHO",
-          "imagen": "img/mucho.png"
+          "imagen": "img/mucho.webp"
         },
         {
           "texto": "POCO",
-          "imagen": "img/poco.png"
+          "imagen": "img/poco.webp"
         },
         {
           "texto": "MÁS",
@@ -59,11 +59,11 @@
         },
         {
           "texto": "SÍ",
-          "imagen": "img/respuestas/sí.png"
+          "imagen": "img/respuestas/sí.webp"
         },
         {
           "texto": "NO",
-          "imagen": "img/respuestas/no.png"
+          "imagen": "img/respuestas/no.webp"
         },
         {
           "texto": "?",
@@ -83,23 +83,23 @@
       "pictogramas": [
         {
           "texto": "HOY",
-          "imagen": "img/hoy.png"
+          "imagen": "img/hoy.webp"
         },
         {
           "texto": "MAÑANA",
-          "imagen": "img/mañana.png"
+          "imagen": "img/mañana.webp"
         },
         {
           "texto": "AYER",
-          "imagen": "img/ayer.png"
+          "imagen": "img/ayer.webp"
         },
         {
           "texto": "AHORA",
-          "imagen": "img/ahora.png"
+          "imagen": "img/ahora.webp"
         },
         {
           "texto": "DESPUÉS",
-          "imagen": "img/después.png"
+          "imagen": "img/después.webp"
         }
       ]
     },
@@ -108,34 +108,34 @@
       "titulo": "PERSONAS Y FAMILIA",
       "color": "azul",
       "icono": {
-        "imagen": "img/familiares/familia.png"
+        "imagen": "img/familiares/familia.webp"
       },
       "disposicion": "fluida",
       "tamano": 16,
       "pictogramas": [
         {
           "texto": "YO",
-          "imagen": "img/familiares/yo.png"
+          "imagen": "img/familiares/yo.webp"
         },
         {
           "texto": "TÚ",
-          "imagen": "img/familiares/tú.png"
+          "imagen": "img/familiares/tú.webp"
         },
         {
           "texto": "ÉL",
-          "imagen": "img/familiares/él.png"
+          "imagen": "img/familiares/él.webp"
         },
         {
           "texto": "ELLA",
-          "imagen": "img/familiares/ella.png"
+          "imagen": "img/familiares/ella.webp"
         },
         {
           "texto": "MAMÁ",
-          "imagen": "img/familiares/mamá.png"
+          "imagen": "img/familiares/mamá.webp"
         },
         {
           "texto": "PAPÁ",
-          "imagen": "img/familiares/papá.png"
+          "imagen": "img/familiares/papá.webp"
         }
       ]
     },
@@ -144,46 +144,46 @@
       "titulo": "ACCIONES",
       "color": "verde",
       "icono": {
-        "imagen": "img/ir.png"
+        "imagen": "img/ir.webp"
       },
       "disposicion": "cuadricula-4",
       "tamano": 16,
       "pictogramas": [
         {
           "texto": "IR",
-          "imagen": "img/ir.png"
+          "imagen": "img/ir.webp"
         },
         {
           "texto": "QUIERO",
-          "imagen": "img/yo quiero.png"
+          "imagen": "img/yo quiero.webp"
         },
         {
           "texto": "NO QUIERO",
-          "imagen": "img/yo no quiero.png"
+          "imagen": "img/yo no quiero.webp"
         },
         {
           "texto": "JUGAR",
-          "imagen": "img/acciones/jugar.png"
+          "imagen": "img/acciones/jugar.webp"
         },
         {
           "texto": "COMER",
-          "imagen": "img/necesidades/comer.png"
+          "imagen": "img/necesidades/comer.webp"
         },
         {
           "texto": "DORMIR",
-          "imagen": "img/acciones/dormir.png"
+          "imagen": "img/acciones/dormir.webp"
         },
         {
           "texto": "ESTUDIAR",
-          "imagen": "img/acciones/estudiar.png"
+          "imagen": "img/acciones/estudiar.webp"
         },
         {
           "texto": "PINTAR",
-          "imagen": "img/pintar.png"
+          "imagen": "img/pintar.webp"
         },
         {
           "texto": "ESPERAR",
-          "imagen": "img/esperar.png"
+          "imagen": "img/esperar.webp"
         }
       ]
     },
@@ -192,50 +192,50 @@
       "titulo": "EMOCIONES",
       "color": "naranja",
       "icono": {
-        "imagen": "img/emociones/alegre.png"
+        "imagen": "img/emociones/alegre.webp"
       },
       "disposicion": "cuadricula-4",
       "tamano": 16,
       "pictogramas": [
         {
           "texto": "ALEGRE",
-          "imagen": "img/emociones/alegre.png"
+          "imagen": "img/emociones/alegre.webp"
         },
         {
           "texto": "TRISTE",
-          "imagen": "img/emociones/triste.png"
+          "imagen": "img/emociones/triste.webp"
         },
         {
           "texto": "ENOJADO",
-          "imagen": "img/emociones/enfadado.png"
+          "imagen": "img/emociones/enfadado.webp"
         },
         {
           "texto": "SORPRENDIDO",
-          "imagen": "img/emociones/sorprendido.png"
+          "imagen": "img/emociones/sorprendido.webp"
         },
         {
           "texto": "ASUSTADO",
-          "imagen": "img/emociones/asustado.png"
+          "imagen": "img/emociones/asustado.webp"
         },
         {
           "texto": "DESANIMADO",
-          "imagen": "img/emociones/desanimado.png"
+          "imagen": "img/emociones/desanimado.webp"
         },
         {
           "texto": "ABURRIDO",
-          "imagen": "img/emociones/aburrido.png"
+          "imagen": "img/emociones/aburrido.webp"
         },
         {
           "texto": "DIVERTIDO",
-          "imagen": "img/emociones/divertido.png"
+          "imagen": "img/emociones/divertido.webp"
         },
         {
           "texto": "CANSADO",
-          "imagen": "img/emociones/cansado.png"
+          "imagen": "img/emociones/cansado.webp"
         },
         {
           "texto": "CONTENTO",
-          "imagen": "img/emociones/contento.png"
+          "imagen": "img/emociones/contento.webp"
         }
       ]
     },
@@ -244,7 +244,7 @@
       "titulo": "SALUDOS Y SOCIAL",
       "color": "indigo",
       "icono": {
-        "imagen": "img/saludos/saludo.png",
+        "imagen": "img/saludos/saludo.webp",
         "alt": "SALUDOS"
       },
       "disposicion": "cuadricula-4",
@@ -252,27 +252,27 @@
       "pictogramas": [
         {
           "texto": "HOLA",
-          "imagen": "img/saludos/hola.png"
+          "imagen": "img/saludos/hola.webp"
         },
         {
           "texto": "BUEN DÍA",
-          "imagen": "img/saludos/buenos días.png"
+          "imagen": "img/saludos/buenos días.webp"
         },
         {
           "texto": "BUENAS TARDES",
-          "imagen": "img/saludos/buenas tardes.png"
+          "imagen": "img/saludos/buenas tardes.webp"
         },
         {
           "texto": "CHAU",
-          "imagen": "img/saludos/adiós.png"
+          "imagen": "img/saludos/adiós.webp"
         },
         {
           "texto": "POR FAVOR",
-          "imagen": "img/por favor.png"
+          "imagen": "img/por favor.webp"
         },
         {
           "texto": "GRACIAS",
-          "imagen": "img/respuestas/gracias.png"
+          "imagen": "img/respuestas/gracias.webp"
         }
       ]
     },
@@ -281,7 +281,7 @@
       "titulo": "ESPACIOS ESCOLARES",
       "color": "indigo",
       "icono": {
-        "imagen": "img/espacios_escuela/espacios.png",
+        "imagen": "img/espacios_escuela/espacios.webp",
         "alt": "ESPACIOS"
       },
       "disposicion": "cuadricula-4",
@@ -289,27 +289,27 @@
       "pictogramas": [
         {
           "texto": "ESCUELA",
-          "imagen": "img/escuela.png"
+          "imagen": "img/escuela.webp"
         },
         {
           "texto": "AULA",
-          "imagen": "img/espacios_escuela/aula.png"
+          "imagen": "img/espacios_escuela/aula.webp"
         },
         {
           "texto": "BAÑO",
-          "imagen": "img/espacios_escuela/baños.png"
+          "imagen": "img/espacios_escuela/baños.webp"
         },
         {
           "texto": "PATIO",
-          "imagen": "img/escuela/recreo.png"
+          "imagen": "img/escuela/recreo.webp"
         },
         {
           "texto": "BIBLIOTECA",
-          "imagen": "img/espacios_escuela/biblioteca.png"
+          "imagen": "img/espacios_escuela/biblioteca.webp"
         },
         {
           "texto": "DIRECCIÓN",
-          "imagen": "img/espacios_escuela/dirección.png"
+          "imagen": "img/espacios_escuela/dirección.webp"
         }
       ]
     },
@@ -318,7 +318,7 @@
       "titulo": "MATERIALES/ASIGNATURAS",
       "color": "indigo",
       "icono": {
-        "imagen": "img/escuela/material escolar.png",
+        "imagen": "img/escuela/material escolar.webp",
         "alt": "MATERIALES"
       },
       "disposicion": "cuadricula-4",
@@ -326,180 +326,180 @@
       "pictogramas": [
         {
           "texto": "LIBRO",
-          "imagen": "img/escuela/libro.png"
+          "imagen": "img/escuela/libro.webp"
         },
         {
           "texto": "CUADERNO",
-          "imagen": "img/escuela/cuaderno.png"
+          "imagen": "img/escuela/cuaderno.webp"
         },
         {
           "texto": "LÁPIZ",
-          "imagen": "img/escuela/lápiz.png"
+          "imagen": "img/escuela/lápiz.webp"
         },
         {
           "texto": "CRAYONES",
-          "imagen": "img/escuela/pinturas.png"
+          "imagen": "img/escuela/pinturas.webp"
         },
         {
           "texto": "LAPICERA",
-          "imagen": "img/escuela/bolígrafo.png"
+          "imagen": "img/escuela/bolígrafo.webp"
         },
         {
           "texto": "HOJAS",
-          "imagen": "img/escuela/papeles.png"
+          "imagen": "img/escuela/papeles.webp"
         },
         {
           "texto": "SACAPUNTAS",
-          "imagen": "img/escuela/sacapuntas.png"
+          "imagen": "img/escuela/sacapuntas.webp"
         },
         {
           "texto": "MESA",
-          "imagen": "img/escuela/mesa de colegio.png"
+          "imagen": "img/escuela/mesa de colegio.webp"
         },
         {
           "texto": "SILLA",
-          "imagen": "img/escuela/silla de colegio.png"
+          "imagen": "img/escuela/silla de colegio.webp"
         },
         {
           "texto": "PIZARRÓN",
-          "imagen": "img/escuela/pizarrón.png"
+          "imagen": "img/escuela/pizarrón.webp"
         },
         {
           "texto": "CARPETA",
-          "imagen": "img/escuela/carpeta con anillos.png"
+          "imagen": "img/escuela/carpeta con anillos.webp"
         },
         {
           "texto": "BORRADOR",
-          "imagen": "img/escuela/borrador.png"
+          "imagen": "img/escuela/borrador.webp"
         },
         {
           "texto": "REGLA",
-          "imagen": "img/escuela/regla.png"
+          "imagen": "img/escuela/regla.webp"
         },
         {
           "texto": "ESCUADRA",
-          "imagen": "img/escuela/escuadra.png"
+          "imagen": "img/escuela/escuadra.webp"
         },
         {
           "texto": "RÓTULO",
-          "imagen": "img/escuela/etiqueta.png"
+          "imagen": "img/escuela/etiqueta.webp"
         },
         {
           "texto": "TIZA",
-          "imagen": "img/escuela/tiza.png"
+          "imagen": "img/escuela/tiza.webp"
         },
         {
           "texto": "RESALTADOR",
-          "imagen": "img/escuela/rotulador.png"
+          "imagen": "img/escuela/rotulador.webp"
         },
         {
           "texto": "PLASTILINA",
-          "imagen": "img/escuela/plastilina.png"
+          "imagen": "img/escuela/plastilina.webp"
         },
         {
           "texto": "TIJERA",
-          "imagen": "img/escuela/tijeras.png"
+          "imagen": "img/escuela/tijeras.webp"
         },
         {
           "texto": "PLASTICOLA",
-          "imagen": "img/escuela/cola.png"
+          "imagen": "img/escuela/cola.webp"
         },
         {
           "texto": "GOMA",
-          "imagen": "img/escuela/goma.png"
+          "imagen": "img/escuela/goma.webp"
         },
         {
           "texto": "TÉMPERA",
-          "imagen": "img/escuela/témperas.png"
+          "imagen": "img/escuela/témperas.webp"
         },
         {
           "texto": "PINTURA",
-          "imagen": "img/escuela/pintura.png"
+          "imagen": "img/escuela/pintura.webp"
         },
         {
           "texto": "PINCEL",
-          "imagen": "img/escuela/pincel.png"
+          "imagen": "img/escuela/pincel.webp"
         },
         {
           "texto": "CARTULINA",
-          "imagen": "img/escuela/cartulina.png"
+          "imagen": "img/escuela/cartulina.webp"
         },
         {
           "texto": "PAPEL",
-          "imagen": "img/escuela/papel.png"
+          "imagen": "img/escuela/papel.webp"
         },
         {
           "texto": "CARTUCHERA",
-          "imagen": "img/escuela/cartuchera.png"
+          "imagen": "img/escuela/cartuchera.webp"
         },
         {
           "texto": "MOCHILA",
-          "imagen": "img/escuela/mochila.png"
+          "imagen": "img/escuela/mochila.webp"
         },
         {
           "texto": "CUENTO",
-          "imagen": "img/escuela/cuento.png"
+          "imagen": "img/escuela/cuento.webp"
         },
         {
           "texto": "MATEMÁTICA",
-          "imagen": "img/escuela/clase de matemáticas.png"
+          "imagen": "img/escuela/clase de matemáticas.webp"
         },
         {
           "texto": "LENGUA",
-          "imagen": "img/escuela/clase de lengua y literatura.png"
+          "imagen": "img/escuela/clase de lengua y literatura.webp"
         },
         {
           "texto": "CIENCIAS SOCIALES",
-          "imagen": "img/escuela/ciencias sociales.png"
+          "imagen": "img/escuela/ciencias sociales.webp"
         },
         {
           "texto": "CIENCIAS NATURALES",
-          "imagen": "img/escuela/naturales.png"
+          "imagen": "img/escuela/naturales.webp"
         },
         {
           "texto": "MÚSICA",
-          "imagen": "img/escuela/clase de música.png"
+          "imagen": "img/escuela/clase de música.webp"
         },
         {
           "texto": "EDUCACIÓN FÍSICA",
           "etiqueta": "ED. FÍSICA",
-          "imagen": "img/escuela/educación física.png"
+          "imagen": "img/escuela/educación física.webp"
         },
         {
           "texto": "ARTE",
-          "imagen": "img/escuela/arte.png"
+          "imagen": "img/escuela/arte.webp"
         },
         {
           "texto": "TECNOLOGÍA",
-          "imagen": "img/escuela/clase de tecnología.png"
+          "imagen": "img/escuela/clase de tecnología.webp"
         },
         {
           "texto": "INGLÉS",
-          "imagen": "img/escuela/inglés.png"
+          "imagen": "img/escuela/inglés.webp"
         },
         {
           "texto": "RECREO",
-          "imagen": "img/escuela/recreo_hamaca.png"
+          "imagen": "img/escuela/recreo_hamaca.webp"
         },
         {
           "texto": "YO SOY",
-          "imagen": "img/escuela/yoga.png"
+          "imagen": "img/escuela/yoga.webp"
         },
         {
           "texto": "PROYECTO",
-          "imagen": "img/escuela/proyecto.png"
+          "imagen": "img/escuela/proyecto.webp"
         },
         {
           "texto": "EFEMÉRIDES",
-          "imagen": "img/escuela/calendario.png"
+          "imagen": "img/escuela/calendario.webp"
         },
         {
           "texto": "GEOMETRÍA",
-          "imagen": "img/escuela/clase de geometría.png"
+          "imagen": "img/escuela/clase de geometría.webp"
         },
         {
           "texto": "SUSTENTABILIDAD",
-          "imagen": "img/escuela/huerta.png"
+          "imagen": "img/escuela/huerta.webp"
         }
       ]
     },
@@ -508,7 +508,7 @@
       "titulo": "PERSONAL ESCOLAR",
       "color": "indigo",
       "icono": {
-        "imagen": "img/personal_escuela/personas.png",
+        "imagen": "img/personal_escuela/personas.webp",
         "alt": "PERSONAL"
       },
       "disposicion": "cuadricula-4",
@@ -516,19 +516,19 @@
       "pictogramas": [
         {
           "texto": "SEÑO",
-          "imagen": "img/personal_escuela/maestra.png"
+          "imagen": "img/personal_escuela/maestra.webp"
         },
         {
           "texto": "PROFE",
-          "imagen": "img/personal_escuela/profesor.png"
+          "imagen": "img/personal_escuela/profesor.webp"
         },
         {
           "texto": "DIRECTORA",
-          "imagen": "img/personal_escuela/directora.png"
+          "imagen": "img/personal_escuela/directora.webp"
         },
         {
           "texto": "PORTERA",
-          "imagen": "img/personal_escuela/maestranza.png"
+          "imagen": "img/personal_escuela/maestranza.webp"
         }
       ]
     },
@@ -537,7 +537,7 @@
       "titulo": "ASISTENCIA / NECESIDADES",
       "color": "indigo",
       "icono": {
-        "imagen": "img/necesidades/necesidades.png",
+        "imagen": "img/necesidades/necesidades.webp",
         "alt": "NECESIDADES"
       },
       "disposicion": "cuadricula-4",
@@ -546,19 +546,19 @@
         {
           "texto": "NECESITO IR AL BAÑO",
           "etiqueta": "IR AL BAÑO",
-          "imagen": "img/necesidades/baños.png"
+          "imagen": "img/necesidades/baños.webp"
         },
         {
           "texto": "AGUA",
-          "imagen": "img/necesidades/beber_agua.png"
+          "imagen": "img/necesidades/beber_agua.webp"
         },
         {
           "texto": "AYUDA",
-          "imagen": "img/necesidades/ayuda.png"
+          "imagen": "img/necesidades/ayuda.webp"
         },
         {
           "texto": "TENGO FRÍO",
-          "imagen": "img/necesidades/tener frío.png"
+          "imagen": "img/necesidades/tener frío.webp"
         }
       ]
     }

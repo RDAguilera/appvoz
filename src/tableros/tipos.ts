@@ -34,7 +34,7 @@ export interface Pictograma {
   texto: string;
   /** Etiqueta más corta para mostrar en el botón, si no cabe el texto completo. */
   etiqueta?: string;
-  /** Ruta de la imagen, relativa a public/ (por ejemplo "img/saludos/hola.png"). */
+  /** Ruta de la imagen, relativa a public/ (por ejemplo "img/saludos/hola.webp"). */
   imagen?: string;
   /** Nombre de un ícono de Material Icons, para palabras sin pictograma. */
   icono?: string;
