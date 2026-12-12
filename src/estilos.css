@@ -1,3 +1,43 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+/* Efecto visual mientras la voz habla (ver src/voz/resaltado.ts).
+   El borde va hacia adentro del botón: los paneles desplegables recortan lo que sobresale. */
+.hablando {
+  outline: 5px solid #f59e0b;
+  outline-offset: -5px;
+  box-shadow: inset 0 0 0 10px rgba(255, 255, 255, 0.55);
+}
+
+/* Pictograma de la frase armada que está sonando */
+.hablando-frase {
+  background-color: #fde68a;
+  border-radius: 0.5rem;
+  outline: 3px solid #f59e0b;
+  outline-offset: 1px;
+}
+
+/* Zona de la frase armada, mientras suena la frase completa */
+.hablando-zona {
+  border-color: #f59e0b !important;
+  box-shadow: 0 0 0 4px rgba(245, 158, 11, 0.4);
+}
+
+/* Si la persona pidió reducir el movimiento, el resaltado queda fijo: sin latido. */
+/* Si la persona pidió reducir el movimiento, el resaltado queda fijo: sin latido. */
+@media (prefers-reduced-motion: no-preference) {
+  .hablando {
+    animation: latido-voz 1s ease-in-out infinite;
+  }
+}
+
+@keyframes latido-voz {
+  0%,
+  100% {
+    box-shadow: inset 0 0 0 10px rgba(255, 255, 255, 0.55);
+  }
+  50% {
+    box-shadow: inset 0 0 0 10px rgba(255, 255, 255, 0.15);
+  }
+}

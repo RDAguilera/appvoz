@@ -73,6 +73,68 @@ function sintesis(): SpeechSynthesis | null {
   return typeof window !== 'undefined' && 'speechSynthesis' in window ? window.speechSynthesis : null;
 }
 
+// ---------------------------------------------------------------------------
+// Avisos de estado: permiten mostrar en pantalla que la voz está hablando.
+// Se emiten como eventos en `document` (ver resaltado.ts, que los usa).
+// ---------------------------------------------------------------------------
+
+/** Alguien pidió hablar (se emite en el mismo instante del toque). detail: { texto } */
+export const EVENTO_VOZ_PEDIDA = 'voz-pedida';
+/** La voz empezó a sonar. detail: { texto } */
+export const EVENTO_VOZ_INICIO = 'voz-inicio';
+/** La voz terminó o se cortó. */
+export const EVENTO_VOZ_FIN = 'voz-fin';
+/** La voz llegó a una palabra (no todos los navegadores lo informan). detail: { texto, indice } */
+export const EVENTO_VOZ_PALABRA = 'voz-palabra';
+
+export interface DetalleVoz {
+  /** El texto que se está diciendo, tal como lo recibe la voz. */
+  texto: string;
+  /** Posición del carácter donde está la voz (solo en EVENTO_VOZ_PALABRA). */
+  indice?: number;
+}
+
+function avisar(tipo: string, detalle?: DetalleVoz): void {
+  if (typeof document !== 'undefined') document.dispatchEvent(new CustomEvent(tipo, { detail: detalle }));
+}
+
+/** El mensaje que está sonando ahora (los que se cortaron o ya terminaron no cuentan). */
+let sonando: SpeechSynthesisUtterance | null = null;
+let vigilante: ReturnType<typeof setInterval> | undefined;
+
+/** ¿Está hablando la voz en este momento? */
+export function estaHablando(): boolean {
+  return sonando !== null;
+}
+
+function terminar(mensaje?: SpeechSynthesisUtterance): void {
+  // Un mensaje que se cortó para dar paso a otro no debe apagar el aviso del nuevo.
+  if (!sonando || (mensaje && mensaje !== sonando)) return;
+  sonando = null;
+  clearInterval(vigilante);
+  vigilante = undefined;
+  avisar(EVENTO_VOZ_FIN);
+}
+
+function seguirMensaje(mensaje: SpeechSynthesisUtterance): void {
+  mensaje.addEventListener('start', () => {
+    sonando = mensaje;
+    avisar(EVENTO_VOZ_INICIO, { texto: mensaje.text });
+    // Algunos navegadores (sobre todo en iPhone) a veces no avisan el final:
+    // mientras suena, se revisa cada tanto que la voz siga hablando.
+    clearInterval(vigilante);
+    vigilante = setInterval(() => {
+      const synth = sintesis();
+      if (synth && !synth.speaking && !synth.pending) terminar(mensaje);
+    }, 700);
+  });
+  mensaje.addEventListener('end', () => terminar(mensaje));
+  mensaje.addEventListener('error', () => terminar(mensaje));
+  mensaje.addEventListener('boundary', evento => {
+    if (sonando === mensaje) avisar(EVENTO_VOZ_PALABRA, { texto: mensaje.text, indice: evento.charIndex });
+  });
+}
+
 /** Espera a que el navegador cargue las voces (en algunos llegan después de abrir la página). */
 function esperarVoces(synth: SpeechSynthesis, ms = 2000): Promise<SpeechSynthesisVoice[]> {
   const ya = synth.getVoices();
@@ -105,6 +167,7 @@ export function crearMensaje(texto: string, perfil: Perfil = leerPerfil()): Spee
   const synth = sintesis();
   const voz = synth ? elegirVoz(synth.getVoices(), perfil.vozURI) : undefined;
   if (voz) mensaje.voice = voz;
+  seguirMensaje(mensaje);
   return mensaje;
 }
 
@@ -118,6 +181,7 @@ export function crearMensaje(texto: string, perfil: Perfil = leerPerfil()): Spee
 export function hablar(texto: string): boolean {
   const synth = sintesis();
   if (!synth || !texto.trim()) return false;
+  avisar(EVENTO_VOZ_PEDIDA, { texto });
   const decir = () => {
     synth.cancel();
     synth.speak(crearMensaje(texto));
@@ -129,4 +193,5 @@ export function hablar(texto: string): boolean {
 
 export function detener(): void {
   sintesis()?.cancel();
+  terminar();
 }

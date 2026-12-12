@@ -263,6 +263,8 @@ function crearBoton(p: Pictograma, s: Seccion, genero: Genero, ctx: Contexto): B
   const texto = p.variantes?.[genero] ?? p.texto;
   const tamano = p.tamano ?? s.tamano ?? 16;
   const boton = el('button');
+  // Marca para el efecto visual de la voz (src/voz/resaltado.ts).
+  boton.dataset.pictograma = '';
   let etiqueta: HTMLElement;
 
   if (ctx.estilo === 'comunicador') {
