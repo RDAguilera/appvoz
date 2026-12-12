@@ -26,7 +26,7 @@ export const TAMANOS = [8, 16, 20, 28] as const;
 export type Tamano = (typeof TAMANOS)[number];
 
 /** Cómo se dibujan las pantallas: cada una conserva el aspecto que ya tenía. */
-export const ESTILOS = ['comunicador', 'carson', 'construir'] as const;
+export const ESTILOS = ['comunicador', 'carson', 'construir', 'evento'] as const;
 export type Estilo = (typeof ESTILOS)[number];
 
 export interface Pictograma {

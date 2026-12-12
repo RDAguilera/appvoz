@@ -4,6 +4,7 @@ import { registerSW } from 'virtual:pwa-register';
 import { crearMensaje, detener, hablar } from './voz/motor';
 import { iniciarAjustes } from './voz/ajustes';
 import { iniciarEfectoVoz } from './voz/resaltado';
+import { iniciarFrases } from './frases';
 import { iniciarTableros } from './tableros';
 
 // Puente para los scripts que siguen dentro de cada HTML (ver globales.d.ts).
@@ -13,6 +14,7 @@ window.crearMensajeDeVoz = (texto: string) => crearMensaje(texto);
 
 // Primero los tableros: los scripts de cada página buscan sus botones al cargar.
 iniciarTableros();
+iniciarFrases();
 iniciarAjustes();
 iniciarEfectoVoz();
 
