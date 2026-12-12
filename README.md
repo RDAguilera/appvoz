@@ -30,17 +30,17 @@ npm run verificar  # avisa si alguna página usa una imagen que no existe
 | `vite.config.ts` | Build, manifest de la PWA y modo sin conexión (Workbox) |
 | `scripts/` | Herramientas de mantenimiento |
 
-Para agregar un pictograma: copiá el PNG a `public/img/<categoría>/` y usalo en la página.
+Las imágenes de `public/img/` están en WebP. Para agregar un pictograma ver "Agregar o cambiar pictogramas" más abajo.
 No hace falta registrar nada para el modo sin conexión: el build lo incluye solo.
 
 ## Agregar o cambiar pictogramas
 
 Los pictogramas ya no están escritos en el HTML: están en `src/tableros/*.json`.
 
-1. Poné la imagen en `public/img/` (por ejemplo `public/img/alimentos/sopa.png`).
+1. Poné la imagen PNG en `public/img/` (por ejemplo `public/img/alimentos/sopa.png`) y corré `npm run webp -- --borrar-originales`: la convierte a WebP (pesa la mitad, se ve igual).
 2. Abrí el JSON de la pantalla y agregá un bloque dentro de la sección que corresponda:
    ```json
-   { "texto": "SOPA", "imagen": "img/alimentos/sopa.png" }
+   { "texto": "SOPA", "imagen": "img/alimentos/sopa.webp" }
    ```
    - `texto`: lo que dice la voz. `etiqueta` (opcional): un texto más corto para el botón.
    - `icono`: nombre de un ícono de Material Icons, para palabras sin pictograma. `soloTexto: true`: la palabra se muestra en letras grandes (A, DE, UN...).

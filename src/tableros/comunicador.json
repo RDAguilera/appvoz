@@ -9,48 +9,48 @@
       "color": "naranja",
       "colorPictogramas": "indigo",
       "icono": {
-        "imagen": "img/saludos/saludo.png"
+        "imagen": "img/saludos/saludo.webp"
       },
       "disposicion": "cuadricula-3",
       "tamano": 20,
       "pictogramas": [
         {
           "texto": "BUEN DÍA",
-          "imagen": "img/saludos/buenos días.png"
+          "imagen": "img/saludos/buenos días.webp"
         },
         {
           "texto": "BUENAS TARDES",
-          "imagen": "img/saludos/buenas tardes.png"
+          "imagen": "img/saludos/buenas tardes.webp"
         },
         {
           "texto": "BUENAS NOCHES",
-          "imagen": "img/saludos/buenas noches.png"
+          "imagen": "img/saludos/buenas noches.webp"
         },
         {
           "texto": "HOLA",
-          "imagen": "img/saludos/hola.png"
+          "imagen": "img/saludos/hola.webp"
         },
         {
           "texto": "¿CÓMO ESTÁS?",
-          "imagen": "img/saludos/¿cómo estás.png"
+          "imagen": "img/saludos/¿cómo estás.webp"
         },
         {
           "texto": "HASTA LUEGO",
-          "imagen": "img/saludos/hasta luego.png",
+          "imagen": "img/saludos/hasta luego.webp",
           "tamano": 28
         },
         {
           "texto": "CÓMO TE VA",
-          "imagen": "img/saludos/¿cómo te va.png"
+          "imagen": "img/saludos/¿cómo te va.webp"
         },
         {
           "texto": "ADIÓS",
-          "imagen": "img/saludos/adiós.png",
+          "imagen": "img/saludos/adiós.webp",
           "tamano": 28
         },
         {
           "texto": "CHOCAR LOS CINCO",
-          "imagen": "img/saludos/chocar los cinco.png",
+          "imagen": "img/saludos/chocar los cinco.webp",
           "alt": "CHOCAR LOS 5"
         }
       ]
@@ -63,7 +63,7 @@
         "femenino": "rosa"
       },
       "icono": {
-        "imagen": "img/emociones/alegre.png",
+        "imagen": "img/emociones/alegre.webp",
         "alt": "Emociones"
       },
       "disposicion": "cuadricula-3",
@@ -71,63 +71,63 @@
       "pictogramas": [
         {
           "texto": "ALEGRE",
-          "imagen": "img/emociones/alegre.png",
+          "imagen": "img/emociones/alegre.webp",
           "variantes": {
             "femenino": "ALEGRE"
           }
         },
         {
           "texto": "TRISTE",
-          "imagen": "img/emociones/triste.png",
+          "imagen": "img/emociones/triste.webp",
           "variantes": {
             "femenino": "TRISTE"
           }
         },
         {
           "texto": "ENOJADO",
-          "imagen": "img/emociones/enfadado.png",
+          "imagen": "img/emociones/enfadado.webp",
           "variantes": {
             "femenino": "ENOJADA"
           }
         },
         {
           "texto": "SORPRENDIDO",
-          "imagen": "img/emociones/sorprendido.png",
+          "imagen": "img/emociones/sorprendido.webp",
           "variantes": {
             "femenino": "SORPRENDIDA"
           }
         },
         {
           "texto": "ASUSTADO",
-          "imagen": "img/emociones/asustado.png",
+          "imagen": "img/emociones/asustado.webp",
           "variantes": {
             "femenino": "ASUSTADA"
           }
         },
         {
           "texto": "DESANIMADO",
-          "imagen": "img/emociones/desanimado.png",
+          "imagen": "img/emociones/desanimado.webp",
           "variantes": {
             "femenino": "DESANIMADA"
           }
         },
         {
           "texto": "ABURRIDO",
-          "imagen": "img/emociones/aburrido.png",
+          "imagen": "img/emociones/aburrido.webp",
           "variantes": {
             "femenino": "ABURRIDA"
           }
         },
         {
           "texto": "DIVERTIDO",
-          "imagen": "img/emociones/divertido.png",
+          "imagen": "img/emociones/divertido.webp",
           "variantes": {
             "femenino": "DIVERTIDA"
           }
         },
         {
           "texto": "ENAMORADO",
-          "imagen": "img/emociones/enamorado.png",
+          "imagen": "img/emociones/enamorado.webp",
           "alt": "Agradecido",
           "variantes": {
             "femenino": "ENAMORADA"
@@ -135,21 +135,21 @@
         },
         {
           "texto": "CANSADO",
-          "imagen": "img/emociones/cansado.png",
+          "imagen": "img/emociones/cansado.webp",
           "variantes": {
             "femenino": "CANSADA"
           }
         },
         {
           "texto": "AVERGONZADO",
-          "imagen": "img/emociones/avergonzado.png",
+          "imagen": "img/emociones/avergonzado.webp",
           "variantes": {
             "femenino": "AVERGONZADA"
           }
         },
         {
           "texto": "CONTENTO",
-          "imagen": "img/emociones/contento.png",
+          "imagen": "img/emociones/contento.webp",
           "variantes": {
             "femenino": "CONTENTA"
           }
@@ -161,7 +161,7 @@
       "titulo": "FAMILIARES, PERSONAS",
       "color": "amarillo",
       "icono": {
-        "imagen": "img/familiares/familia.png",
+        "imagen": "img/familiares/familia.webp",
         "alt": "Familia"
       },
       "disposicion": "cuadricula-3",
@@ -169,87 +169,87 @@
       "pictogramas": [
         {
           "texto": "FAMILIA",
-          "imagen": "img/familiares/familia.png"
+          "imagen": "img/familiares/familia.webp"
         },
         {
           "texto": "MAMÁ",
-          "imagen": "img/familiares/mamá.png"
+          "imagen": "img/familiares/mamá.webp"
         },
         {
           "texto": "PAPÁ",
-          "imagen": "img/familiares/papá.png"
+          "imagen": "img/familiares/papá.webp"
         },
         {
           "texto": "HERMANA",
-          "imagen": "img/familiares/hermana.png"
+          "imagen": "img/familiares/hermana.webp"
         },
         {
           "texto": "HERMANO",
-          "imagen": "img/familiares/hermano.png"
+          "imagen": "img/familiares/hermano.webp"
         },
         {
           "texto": "ABUELOS",
-          "imagen": "img/familiares/abuelos.png"
+          "imagen": "img/familiares/abuelos.webp"
         },
         {
           "texto": "ABUELA",
-          "imagen": "img/familiares/abuela.png"
+          "imagen": "img/familiares/abuela.webp"
         },
         {
           "texto": "ABUELO",
-          "imagen": "img/familiares/abuelo.png"
+          "imagen": "img/familiares/abuelo.webp"
         },
         {
           "texto": "TÍA",
-          "imagen": "img/familiares/tía.png"
+          "imagen": "img/familiares/tía.webp"
         },
         {
           "texto": "TÍO",
-          "imagen": "img/familiares/tío.png"
+          "imagen": "img/familiares/tío.webp"
         },
         {
           "texto": "PRIMA",
-          "imagen": "img/familiares/prima.png"
+          "imagen": "img/familiares/prima.webp"
         },
         {
           "texto": "PRIMO",
-          "imagen": "img/familiares/primo.png"
+          "imagen": "img/familiares/primo.webp"
         },
         {
           "texto": "PERSONA",
-          "imagen": "img/familiares/persona.png"
+          "imagen": "img/familiares/persona.webp"
         },
         {
           "texto": "YO",
-          "imagen": "img/familiares/yo.png"
+          "imagen": "img/familiares/yo.webp"
         },
         {
           "texto": "TÚ",
-          "imagen": "img/familiares/tú.png"
+          "imagen": "img/familiares/tú.webp"
         },
         {
           "texto": "ÉL",
-          "imagen": "img/familiares/él.png"
+          "imagen": "img/familiares/él.webp"
         },
         {
           "texto": "ELLA",
-          "imagen": "img/familiares/ella.png"
+          "imagen": "img/familiares/ella.webp"
         },
         {
           "texto": "ELLAS",
-          "imagen": "img/familiares/ellas.png"
+          "imagen": "img/familiares/ellas.webp"
         },
         {
           "texto": "ELLOS",
-          "imagen": "img/familiares/ellos.png"
+          "imagen": "img/familiares/ellos.webp"
         },
         {
           "texto": "NOSOTRAS",
-          "imagen": "img/familiares/nosotras.png"
+          "imagen": "img/familiares/nosotras.webp"
         },
         {
           "texto": "NOSOTROS",
-          "imagen": "img/familiares/nosotros.png"
+          "imagen": "img/familiares/nosotros.webp"
         }
       ]
     },
@@ -258,7 +258,7 @@
       "titulo": "USO DIARIO",
       "color": "verde",
       "icono": {
-        "imagen": "img/necesidades/necesidades.png",
+        "imagen": "img/necesidades/necesidades.webp",
         "alt": "Necesidades Básicas"
       },
       "disposicion": "cuadricula-3",
@@ -266,76 +266,76 @@
       "pictogramas": [
         {
           "texto": "SÍ",
-          "imagen": "img/respuestas/sí.png"
+          "imagen": "img/respuestas/sí.webp"
         },
         {
           "texto": "NO",
-          "imagen": "img/respuestas/no.png"
+          "imagen": "img/respuestas/no.webp"
         },
         {
           "texto": "NO LO SÉ",
-          "imagen": "img/respuestas/no lo sé.png"
+          "imagen": "img/respuestas/no lo sé.webp"
         },
         {
           "texto": "POR FAVOR",
-          "imagen": "img/respuestas/por favor.png"
+          "imagen": "img/respuestas/por favor.webp"
         },
         {
           "texto": "LO SIENTO",
-          "imagen": "img/respuestas/lo siento.png"
+          "imagen": "img/respuestas/lo siento.webp"
         },
         {
           "texto": "TENGO HAMBRE",
-          "imagen": "img/necesidades/hambre.png"
+          "imagen": "img/necesidades/hambre.webp"
         },
         {
           "texto": "TOMAR AGUA",
-          "imagen": "img/necesidades/beber_agua.png"
+          "imagen": "img/necesidades/beber_agua.webp"
         },
         {
           "texto": "NECESITO AYUDA",
-          "imagen": "img/necesidades/ayuda.png"
+          "imagen": "img/necesidades/ayuda.webp"
         },
         {
           "texto": "NO NECESITO AYUDA",
-          "imagen": "img/necesidades/no necesito ayuda.png"
+          "imagen": "img/necesidades/no necesito ayuda.webp"
         },
         {
           "texto": "QUIERO IR AL BAÑO",
-          "imagen": "img/necesidades/baños.png"
+          "imagen": "img/necesidades/baños.webp"
         },
         {
           "texto": "ESTOY MAL",
-          "imagen": "img/necesidades/estoy mal.png"
+          "imagen": "img/necesidades/estoy mal.webp"
         },
         {
           "texto": "ESTOY BIEN",
-          "imagen": "img/necesidades/estoy bien.png"
+          "imagen": "img/necesidades/estoy bien.webp"
         },
         {
           "texto": "NECESITO UN MÉDICO",
-          "imagen": "img/necesidades/médico.png"
+          "imagen": "img/necesidades/médico.webp"
         },
         {
           "texto": "NECESITO DESCANSAR",
-          "imagen": "img/necesidades/descansar.png"
+          "imagen": "img/necesidades/descansar.webp"
         },
         {
           "texto": "TENGO FRÍO",
-          "imagen": "img/necesidades/tener frío.png"
+          "imagen": "img/necesidades/tener frío.webp"
         },
         {
           "texto": "TENGO CALOR",
-          "imagen": "img/necesidades/calor.png"
+          "imagen": "img/necesidades/calor.webp"
         },
         {
           "texto": "ME QUIERO BAÑAR",
-          "imagen": "img/necesidades/bañar.png",
+          "imagen": "img/necesidades/bañar.webp",
           "alt": "MEQUIERO BAÑAR"
         },
         {
           "texto": "QUIERO DORMIR",
-          "imagen": "img/acciones/dormir.png"
+          "imagen": "img/acciones/dormir.webp"
         }
       ],
       "subsecciones": [
@@ -343,90 +343,90 @@
           "titulo": "INDUMENTARIA",
           "color": "rosa",
           "icono": {
-            "imagen": "img/indumentaria/indumentaria.png"
+            "imagen": "img/indumentaria/indumentaria.webp"
           },
           "tamano": 20,
           "pictogramas": [
             {
               "texto": "CAMISA",
-              "imagen": "img/indumentaria/camisa.png"
+              "imagen": "img/indumentaria/camisa.webp"
             },
             {
               "texto": "PANTALÓN",
-              "imagen": "img/indumentaria/vaqueros.png"
+              "imagen": "img/indumentaria/vaqueros.webp"
             },
             {
               "texto": "ZAPATOS",
-              "imagen": "img/indumentaria/zapatos.png"
+              "imagen": "img/indumentaria/zapatos.webp"
             },
             {
               "texto": "REMERA",
-              "imagen": "img/indumentaria/remera.png"
+              "imagen": "img/indumentaria/remera.webp"
             },
             {
               "texto": "CAMISA CORTA",
-              "imagen": "img/indumentaria/camisa-manga-corta.png",
+              "imagen": "img/indumentaria/camisa-manga-corta.webp",
               "alt": "Camisa Manga Corta"
             },
             {
               "texto": "CHOMBA",
-              "imagen": "img/indumentaria/camisa-polo.png"
+              "imagen": "img/indumentaria/camisa-polo.webp"
             },
             {
               "texto": "CAMISETA",
-              "imagen": "img/indumentaria/camiseta-dama.png"
+              "imagen": "img/indumentaria/camiseta-dama.webp"
             },
             {
               "texto": "MUSCULOSA",
-              "imagen": "img/indumentaria/camiseta-sin-mangas.png"
+              "imagen": "img/indumentaria/camiseta-sin-mangas.webp"
             },
             {
               "texto": "CALZA",
-              "imagen": "img/indumentaria/calsa-dama.png"
+              "imagen": "img/indumentaria/calsa-dama.webp"
             },
             {
               "texto": "PANTALÓN AJUSTADO",
-              "imagen": "img/indumentaria/pantalones-ajustados.png"
+              "imagen": "img/indumentaria/pantalones-ajustados.webp"
             },
             {
               "texto": "CAMISETA DE FÚTBOL",
-              "imagen": "img/indumentaria/camiseta-de-futbol.png",
+              "imagen": "img/indumentaria/camiseta-de-futbol.webp",
               "alt": "Camiseta Fútbol"
             },
             {
               "texto": "VESTIDO",
-              "imagen": "img/indumentaria/vestido.png",
-              "imagenAlternativa": "img/indumentaria/indumentaria.png"
+              "imagen": "img/indumentaria/vestido.webp",
+              "imagenAlternativa": "img/indumentaria/indumentaria.webp"
             },
             {
               "texto": "POLLERA",
-              "imagen": "img/indumentaria/pollera.png",
-              "imagenAlternativa": "img/indumentaria/indumentaria.png"
+              "imagen": "img/indumentaria/pollera.webp",
+              "imagenAlternativa": "img/indumentaria/indumentaria.webp"
             },
             {
               "texto": "ABRIGO",
-              "imagen": "img/indumentaria/abrigo.png",
-              "imagenAlternativa": "img/indumentaria/indumentaria.png"
+              "imagen": "img/indumentaria/abrigo.webp",
+              "imagenAlternativa": "img/indumentaria/indumentaria.webp"
             },
             {
               "texto": "MEDIAS",
-              "imagen": "img/indumentaria/medias.png",
-              "imagenAlternativa": "img/indumentaria/indumentaria.png"
+              "imagen": "img/indumentaria/medias.webp",
+              "imagenAlternativa": "img/indumentaria/indumentaria.webp"
             },
             {
               "texto": "ROPA INTERIOR",
-              "imagen": "img/indumentaria/ropa-interior.png",
-              "imagenAlternativa": "img/indumentaria/indumentaria.png"
+              "imagen": "img/indumentaria/ropa-interior.webp",
+              "imagenAlternativa": "img/indumentaria/indumentaria.webp"
             },
             {
               "texto": "PIJAMA",
-              "imagen": "img/indumentaria/pijama.png",
-              "imagenAlternativa": "img/indumentaria/indumentaria.png"
+              "imagen": "img/indumentaria/pijama.webp",
+              "imagenAlternativa": "img/indumentaria/indumentaria.webp"
             },
             {
               "texto": "GORRA",
-              "imagen": "img/indumentaria/gorra.png",
-              "imagenAlternativa": "img/indumentaria/indumentaria.png"
+              "imagen": "img/indumentaria/gorra.webp",
+              "imagenAlternativa": "img/indumentaria/indumentaria.webp"
             }
           ]
         },
@@ -434,178 +434,178 @@
           "titulo": "ALIMENTOS",
           "color": "rojo",
           "icono": {
-            "imagen": "img/alimentos/alimentos.png"
+            "imagen": "img/alimentos/alimentos.webp"
           },
           "tamano": 20,
           "pictogramas": [
             {
               "texto": "FRUTA",
-              "imagen": "img/alimentos/fruta.png"
+              "imagen": "img/alimentos/fruta.webp"
             },
             {
               "texto": "VERDURA",
-              "imagen": "img/alimentos/verduras.png"
+              "imagen": "img/alimentos/verduras.webp"
             },
             {
               "texto": "MANZANA",
-              "imagen": "img/alimentos/manzana.png"
+              "imagen": "img/alimentos/manzana.webp"
             },
             {
               "texto": "BANANA",
-              "imagen": "img/alimentos/banana_ia_sf.png"
+              "imagen": "img/alimentos/banana_ia_sf.webp"
             },
             {
               "texto": "NARANJA",
-              "imagen": "img/alimentos/naranja.png"
+              "imagen": "img/alimentos/naranja.webp"
             },
             {
               "texto": "PERA",
-              "imagen": "img/alimentos/pera.png"
+              "imagen": "img/alimentos/pera.webp"
             },
             {
               "texto": "PAPAS FRITAS",
-              "imagen": "img/alimentos/papas-fritas.png"
+              "imagen": "img/alimentos/papas-fritas.webp"
             },
             {
               "texto": "ENSALADA",
-              "imagen": "img/alimentos/ensalada.png",
-              "imagenAlternativa": "img/alimentos/verduras.png"
+              "imagen": "img/alimentos/ensalada.webp",
+              "imagenAlternativa": "img/alimentos/verduras.webp"
             },
             {
               "texto": "CARNE",
-              "imagen": "img/alimentos/carne.png"
+              "imagen": "img/alimentos/carne.webp"
             },
             {
               "texto": "POLLO",
-              "imagen": "img/alimentos/pollo.png"
+              "imagen": "img/alimentos/pollo.webp"
             },
             {
               "texto": "PESCADO",
-              "imagen": "img/alimentos/pescado.png"
+              "imagen": "img/alimentos/pescado.webp"
             },
             {
               "texto": "HAMBURGUESA",
-              "imagen": "img/alimentos/hamburguesa.png"
+              "imagen": "img/alimentos/hamburguesa.webp"
             },
             {
               "texto": "PIZZA",
-              "imagen": "img/alimentos/pizza.png"
+              "imagen": "img/alimentos/pizza.webp"
             },
             {
               "texto": "PANCHO",
-              "imagen": "img/alimentos/pancho.png"
+              "imagen": "img/alimentos/pancho.webp"
             },
             {
               "texto": "SANDWICH DE POLLO",
-              "imagen": "img/alimentos/sandwich_pollo-sf.png"
+              "imagen": "img/alimentos/sandwich_pollo-sf.webp"
             },
             {
               "texto": "MILANESA",
-              "imagen": "img/alimentos/milanesa.png",
-              "imagenAlternativa": "img/alimentos/carne.png"
+              "imagen": "img/alimentos/milanesa.webp",
+              "imagenAlternativa": "img/alimentos/carne.webp"
             },
             {
               "texto": "ASADO",
-              "imagen": "img/alimentos/asado.png",
-              "imagenAlternativa": "img/alimentos/carne.png"
+              "imagen": "img/alimentos/asado.webp",
+              "imagenAlternativa": "img/alimentos/carne.webp"
             },
             {
               "texto": "EMPANADAS",
-              "imagen": "img/alimentos/empanadas.png",
-              "imagenAlternativa": "img/alimentos/alimentos.png"
+              "imagen": "img/alimentos/empanadas.webp",
+              "imagenAlternativa": "img/alimentos/alimentos.webp"
             },
             {
               "texto": "CHORIPÁN",
-              "imagen": "img/alimentos/choripan.png",
-              "imagenAlternativa": "img/alimentos/pancho.png"
+              "imagen": "img/alimentos/choripan.webp",
+              "imagenAlternativa": "img/alimentos/pancho.webp"
             },
             {
               "texto": "FIDEOS",
-              "imagen": "img/alimentos/fideos.png",
-              "imagenAlternativa": "img/alimentos/alimentos.png"
+              "imagen": "img/alimentos/fideos.webp",
+              "imagenAlternativa": "img/alimentos/alimentos.webp"
             },
             {
               "texto": "ARROZ",
-              "imagen": "img/alimentos/arroz.png"
+              "imagen": "img/alimentos/arroz.webp"
             },
             {
               "texto": "LECHE",
-              "imagen": "img/alimentos/leche.png"
+              "imagen": "img/alimentos/leche.webp"
             },
             {
               "texto": "YOGURT",
-              "imagen": "img/alimentos/yogurt.png"
+              "imagen": "img/alimentos/yogurt.webp"
             },
             {
               "texto": "QUESO",
-              "imagen": "img/alimentos/queso.png"
+              "imagen": "img/alimentos/queso.webp"
             },
             {
               "texto": "HUEVO",
-              "imagen": "img/alimentos/huevo.png"
+              "imagen": "img/alimentos/huevo.webp"
             },
             {
               "texto": "PAN",
-              "imagen": "img/alimentos/pan.png"
+              "imagen": "img/alimentos/pan.webp"
             },
             {
               "texto": "GALLETAS",
-              "imagen": "img/alimentos/galletas.png"
+              "imagen": "img/alimentos/galletas.webp"
             },
             {
               "texto": "CEREALES",
-              "imagen": "img/alimentos/cereales.png"
+              "imagen": "img/alimentos/cereales.webp"
             },
             {
               "texto": "BARRA CEREALES",
-              "imagen": "img/alimentos/barra_cereales.png",
+              "imagen": "img/alimentos/barra_cereales.webp",
               "alt": "Barra de Cereales"
             },
             {
               "texto": "FACTURAS",
-              "imagen": "img/alimentos/medialunas.png",
-              "imagenAlternativa": "img/alimentos/pan.png",
+              "imagen": "img/alimentos/medialunas.webp",
+              "imagenAlternativa": "img/alimentos/pan.webp",
               "alt": "Medialunas"
             },
             {
               "texto": "DULCE DE LECHE",
-              "imagen": "img/alimentos/dulce_de_leche.png",
-              "imagenAlternativa": "img/alimentos/alimentos.png"
+              "imagen": "img/alimentos/dulce_de_leche.webp",
+              "imagenAlternativa": "img/alimentos/alimentos.webp"
             },
             {
               "texto": "MATE",
-              "imagen": "img/alimentos/mate.png",
-              "imagenAlternativa": "img/alimentos/beber.png"
+              "imagen": "img/alimentos/mate.webp",
+              "imagenAlternativa": "img/alimentos/beber.webp"
             },
             {
               "texto": "AGUA",
-              "imagen": "img/alimentos/agua.png"
+              "imagen": "img/alimentos/agua.webp"
             },
             {
               "texto": "GASEOSA",
-              "imagen": "img/alimentos/gaseosa.png"
+              "imagen": "img/alimentos/gaseosa.webp"
             },
             {
               "texto": "LIMONADA",
-              "imagen": "img/alimentos/limonada.png"
+              "imagen": "img/alimentos/limonada.webp"
             },
             {
               "texto": "JUGO",
-              "imagen": "img/alimentos/jugo.png",
-              "imagenAlternativa": "img/alimentos/beber.png"
+              "imagen": "img/alimentos/jugo.webp",
+              "imagenAlternativa": "img/alimentos/beber.webp"
             },
             {
               "texto": "HELADO",
-              "imagen": "img/alimentos/helado.png"
+              "imagen": "img/alimentos/helado.webp"
             },
             {
               "texto": "BUDÍN",
-              "imagen": "img/alimentos/budin.png"
+              "imagen": "img/alimentos/budin.webp"
             },
             {
               "texto": "ALFAJOR",
-              "imagen": "img/alimentos/alfajor.png",
-              "imagenAlternativa": "img/alimentos/galletas.png"
+              "imagen": "img/alimentos/alfajor.webp",
+              "imagenAlternativa": "img/alimentos/galletas.webp"
             }
           ]
         }
@@ -616,7 +616,7 @@
       "titulo": "PREGUNTAS",
       "color": "violeta",
       "icono": {
-        "imagen": "img/respuestas/respuesta.png",
+        "imagen": "img/respuestas/respuesta.webp",
         "alt": "Respuestas rápidas"
       },
       "disposicion": "cuadricula-3",
@@ -624,177 +624,177 @@
       "pictogramas": [
         {
           "texto": "¿CUÁNTO?",
-          "imagen": "img/respuestas/pregunta.png",
+          "imagen": "img/respuestas/pregunta.webp",
           "alt": "Cuánto"
         },
         {
           "texto": "¿CUÁNDO?",
-          "imagen": "img/respuestas/pregunta.png",
+          "imagen": "img/respuestas/pregunta.webp",
           "alt": "Cuándo"
         },
         {
           "texto": "¿DÓNDE?",
-          "imagen": "img/respuestas/pregunta.png",
+          "imagen": "img/respuestas/pregunta.webp",
           "alt": "Dónde"
         },
         {
           "texto": "¿QUIÉN?",
-          "imagen": "img/respuestas/pregunta.png",
+          "imagen": "img/respuestas/pregunta.webp",
           "alt": "Quién"
         },
         {
           "texto": "¿QUÉ?",
-          "imagen": "img/respuestas/pregunta.png",
+          "imagen": "img/respuestas/pregunta.webp",
           "alt": "Qué"
         },
         {
           "texto": "¿POR QUÉ?",
-          "imagen": "img/respuestas/pregunta.png",
+          "imagen": "img/respuestas/pregunta.webp",
           "alt": "Por qué"
         },
         {
           "texto": "¿PARA QUÉ?",
-          "imagen": "img/respuestas/pregunta.png",
+          "imagen": "img/respuestas/pregunta.webp",
           "alt": "Para qué"
         },
         {
           "texto": "¿CÓMO?",
-          "imagen": "img/respuestas/pregunta.png",
+          "imagen": "img/respuestas/pregunta.webp",
           "alt": "Cómo"
         },
         {
           "texto": "¿POR QUÉ NO?",
-          "imagen": "img/respuestas/pregunta.png",
+          "imagen": "img/respuestas/pregunta.webp",
           "alt": "Por qué no"
         },
         {
           "texto": "¿CÓMO SE DICE?",
-          "imagen": "img/respuestas/pregunta.png",
+          "imagen": "img/respuestas/pregunta.webp",
           "alt": "Cómo se dice"
         },
         {
           "texto": "¿CÓMO SE ESCRIBE?",
-          "imagen": "img/respuestas/pregunta.png",
+          "imagen": "img/respuestas/pregunta.webp",
           "alt": "Cómo se escribe"
         },
         {
           "texto": "¿CÓMO SE PRONUNCIA?",
-          "imagen": "img/respuestas/pregunta.png",
+          "imagen": "img/respuestas/pregunta.webp",
           "alt": "Cómo se pronuncia"
         },
         {
           "texto": "¿QUÉ SIGNIFICA?",
-          "imagen": "img/respuestas/pregunta.png",
+          "imagen": "img/respuestas/pregunta.webp",
           "alt": "Qué significa"
         },
         {
           "texto": "¿QUÉ ES?",
-          "imagen": "img/respuestas/pregunta.png",
+          "imagen": "img/respuestas/pregunta.webp",
           "alt": "Qué es"
         },
         {
           "texto": "¿QUÉ PASA?",
-          "imagen": "img/respuestas/pregunta.png",
+          "imagen": "img/respuestas/pregunta.webp",
           "alt": "Qué pasa"
         },
         {
           "texto": "¿QUÉ OCURRE?",
-          "imagen": "img/respuestas/pregunta.png",
+          "imagen": "img/respuestas/pregunta.webp",
           "alt": "Qué ocurre"
         },
         {
           "texto": "¿QUÉ SUCEDE?",
-          "imagen": "img/respuestas/pregunta.png",
+          "imagen": "img/respuestas/pregunta.webp",
           "alt": "Qué sucede"
         },
         {
           "texto": "¿QUÉ QUIERES?",
-          "imagen": "img/respuestas/pregunta.png",
+          "imagen": "img/respuestas/pregunta.webp",
           "alt": "Qué quieres"
         },
         {
           "texto": "¿QUÉ NECESITAS?",
-          "imagen": "img/respuestas/pregunta.png",
+          "imagen": "img/respuestas/pregunta.webp",
           "alt": "Qué necesitas"
         },
         {
           "texto": "¿TE AYUDO?",
-          "imagen": "img/respuestas/pregunta.png",
+          "imagen": "img/respuestas/pregunta.webp",
           "alt": "Te ayudo"
         },
         {
           "texto": "¿PUEDO IR A TU CASA?",
-          "imagen": "img/respuestas/pregunta.png",
+          "imagen": "img/respuestas/pregunta.webp",
           "alt": "Puedo ir a tu casa"
         },
         {
           "texto": "¿PUEDES VENIR A MI CASA?",
-          "imagen": "img/respuestas/pregunta.png",
+          "imagen": "img/respuestas/pregunta.webp",
           "alt": "Puedes venir a mi casa"
         },
         {
           "texto": "¿QUÉ QUIERES HACER?",
-          "imagen": "img/respuestas/pregunta.png",
+          "imagen": "img/respuestas/pregunta.webp",
           "alt": "Qué quieres hacer"
         },
         {
           "texto": "¿QUÉ QUIERES DECIR?",
-          "imagen": "img/respuestas/pregunta.png",
+          "imagen": "img/respuestas/pregunta.webp",
           "alt": "Qué quieres decir"
         },
         {
           "texto": "¿QUÉ QUIERES SABER?",
-          "imagen": "img/respuestas/pregunta.png",
+          "imagen": "img/respuestas/pregunta.webp",
           "alt": "Qué quieres saber"
         },
         {
           "texto": "¿QUÉ QUIERES PREGUNTAR?",
-          "imagen": "img/respuestas/pregunta.png",
+          "imagen": "img/respuestas/pregunta.webp",
           "alt": "Qué quieres preguntar"
         },
         {
           "texto": "¿QUÉ QUIERES APRENDER?",
-          "imagen": "img/respuestas/pregunta.png",
+          "imagen": "img/respuestas/pregunta.webp",
           "alt": "Qué quieres aprender"
         },
         {
           "texto": "¿QUÉ QUIERES HACER AHORA?",
-          "imagen": "img/respuestas/pregunta.png",
+          "imagen": "img/respuestas/pregunta.webp",
           "alt": "Qué quieres hacer ahora"
         },
         {
           "texto": "¿QUÉ QUIERES HACER DESPUÉS?",
-          "imagen": "img/respuestas/pregunta.png",
+          "imagen": "img/respuestas/pregunta.webp",
           "alt": "Qué quieres hacer después"
         },
         {
           "texto": "¿QUÉ QUIERES HACER MAÑANA?",
-          "imagen": "img/respuestas/pregunta.png",
+          "imagen": "img/respuestas/pregunta.webp",
           "alt": "Qué quieres hacer mañana"
         },
         {
           "texto": "¿QUÉ QUIERES HACER HOY?",
-          "imagen": "img/respuestas/pregunta.png",
+          "imagen": "img/respuestas/pregunta.webp",
           "alt": "Qué quieres hacer hoy"
         },
         {
           "texto": "¿QUÉ QUIERES HACER ESTA TARDE?",
-          "imagen": "img/respuestas/pregunta.png",
+          "imagen": "img/respuestas/pregunta.webp",
           "alt": "Qué quieres hacer esta tarde"
         },
         {
           "texto": "¿QUÉ QUIERES HACER ESTA NOCHE?",
-          "imagen": "img/respuestas/pregunta.png",
+          "imagen": "img/respuestas/pregunta.webp",
           "alt": "Qué quieres hacer esta noche"
         },
         {
           "texto": "¿QUÉ QUIERES HACER EL FIN DE SEMANA?",
-          "imagen": "img/respuestas/pregunta.png",
+          "imagen": "img/respuestas/pregunta.webp",
           "alt": "Qué quieres hacer el fin de semana"
         },
         {
           "texto": "¿QUÉ QUIERES HACER EN VACACIONES?",
-          "imagen": "img/respuestas/pregunta.png",
+          "imagen": "img/respuestas/pregunta.webp",
           "alt": "Qué quieres hacer en vacaciones"
         }
       ]
