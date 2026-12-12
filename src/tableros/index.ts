@@ -8,6 +8,7 @@ import { leerPerfil, type Perfil } from '../voz/perfil';
 import carson from './carson.json';
 import comunicador from './comunicador.json';
 import construirFrases from './construir-frases.json';
+import eventoInteractivo from './evento-interactivo.json';
 import { dibujarTablero, type TableroDibujado } from './render';
 import type { Tablero } from './tipos';
 
@@ -15,6 +16,7 @@ export const TABLEROS: Record<string, Tablero> = {
   [comunicador.id]: comunicador as Tablero,
   [carson.id]: carson as Tablero,
   [construirFrases.id]: construirFrases as Tablero,
+  [eventoInteractivo.id]: eventoInteractivo as Tablero,
 };
 
 export function iniciarTableros(): void {

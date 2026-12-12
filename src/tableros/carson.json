@@ -207,35 +207,59 @@
         },
         {
           "texto": "ENOJADO",
-          "imagen": "img/emociones/enfadado.webp"
+          "imagen": "img/emociones/enfadado.webp",
+          "variantes": {
+            "femenino": "ENOJADA"
+          }
         },
         {
           "texto": "SORPRENDIDO",
-          "imagen": "img/emociones/sorprendido.webp"
+          "imagen": "img/emociones/sorprendido.webp",
+          "variantes": {
+            "femenino": "SORPRENDIDA"
+          }
         },
         {
           "texto": "ASUSTADO",
-          "imagen": "img/emociones/asustado.webp"
+          "imagen": "img/emociones/asustado.webp",
+          "variantes": {
+            "femenino": "ASUSTADA"
+          }
         },
         {
           "texto": "DESANIMADO",
-          "imagen": "img/emociones/desanimado.webp"
+          "imagen": "img/emociones/desanimado.webp",
+          "variantes": {
+            "femenino": "DESANIMADA"
+          }
         },
         {
           "texto": "ABURRIDO",
-          "imagen": "img/emociones/aburrido.webp"
+          "imagen": "img/emociones/aburrido.webp",
+          "variantes": {
+            "femenino": "ABURRIDA"
+          }
         },
         {
           "texto": "DIVERTIDO",
-          "imagen": "img/emociones/divertido.webp"
+          "imagen": "img/emociones/divertido.webp",
+          "variantes": {
+            "femenino": "DIVERTIDA"
+          }
         },
         {
           "texto": "CANSADO",
-          "imagen": "img/emociones/cansado.webp"
+          "imagen": "img/emociones/cansado.webp",
+          "variantes": {
+            "femenino": "CANSADA"
+          }
         },
         {
           "texto": "CONTENTO",
-          "imagen": "img/emociones/contento.webp"
+          "imagen": "img/emociones/contento.webp",
+          "variantes": {
+            "femenino": "CONTENTA"
+          }
         }
       ]
     },

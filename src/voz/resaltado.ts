@@ -60,9 +60,10 @@ function crearIndicador(): HTMLElement {
     'flex h-7 w-7 items-center justify-center rounded-full bg-white/25 hover:bg-white/40 focus:outline-none focus:ring-2 focus:ring-white';
   boton.setAttribute('aria-label', 'Detener la voz');
   boton.title = 'Detener';
+  // Cuadradito de "detener" dibujado con CSS: no depende de la fuente de íconos (que no está en todas las páginas ni sin conexión).
   const icono = document.createElement('span');
-  icono.className = 'material-icons-round text-base';
-  icono.textContent = 'stop';
+  icono.className = 'block h-3 w-3 rounded-sm bg-white';
+  icono.setAttribute('aria-hidden', 'true');
   boton.append(icono);
   boton.addEventListener('click', () => detener());
 

@@ -1,0 +1,260 @@
+{
+  "id": "evento-interactivo",
+  "titulo": "Evento interactivo",
+  "estilo": "evento",
+  "secciones": [
+    {
+      "id": "saludos",
+      "titulo": "SALUDOS",
+      "color": "naranja",
+      "disposicion": "cuadricula-3",
+      "icono": {
+        "imagen": "img/saludos/saludo.webp",
+        "alt": "SALUDOS"
+      },
+      "colorPictogramas": "naranja",
+      "pictogramas": [
+        {
+          "texto": "BUEN DÍA",
+          "imagen": "img/saludos/buenos días.webp",
+          "tamanoTexto": "mediano"
+        },
+        {
+          "texto": "BUENAS TARDES",
+          "imagen": "img/saludos/buenas tardes.webp",
+          "tamanoTexto": "mediano"
+        },
+        {
+          "texto": "¡HOLA!",
+          "imagen": "img/saludos/hola.webp",
+          "alt": "Hola",
+          "tamanoTexto": "mediano"
+        },
+        {
+          "texto": "¿CÓMO ESTÁS?",
+          "imagen": "img/saludos/¿cómo estás.webp",
+          "alt": "¿Cómo estás?",
+          "tamanoTexto": "mediano"
+        },
+        {
+          "texto": "¡ADIÓS!",
+          "imagen": "img/saludos/adiós.webp",
+          "alt": "Adiós",
+          "tamanoTexto": "mediano"
+        },
+        {
+          "texto": "HASTA LUEGO",
+          "imagen": "img/saludos/hasta luego.webp",
+          "tamanoTexto": "mediano"
+        }
+      ]
+    },
+    {
+      "id": "feria-de-emprendedores",
+      "titulo": "Feria de Emprendedores",
+      "color": "verde",
+      "disposicion": "cuadricula-3",
+      "colorPictogramas": "verde",
+      "pictogramas": [
+        {
+          "texto": "¿Cuánto cuesta?",
+          "imagen": "img/respuestas/pregunta.webp"
+        },
+        {
+          "texto": "Quiero comprar",
+          "imagen": "img/comprar.webp"
+        },
+        {
+          "texto": "¿Puedo pagar con...?",
+          "imagen": "img/respuestas/pregunta.webp"
+        },
+        {
+          "texto": "QR",
+          "imagen": "img/qr.webp"
+        },
+        {
+          "texto": "Efectivo",
+          "imagen": "img/efectivo.webp"
+        },
+        {
+          "texto": "Transferencia",
+          "imagen": "img/transferencia.webp"
+        },
+        {
+          "texto": "¡Gracias!",
+          "imagen": "img/respuestas/gracias.webp",
+          "alt": "Gracias"
+        }
+      ]
+    },
+    {
+      "id": "juegos-infantiles",
+      "titulo": "Juegos Infantiles",
+      "color": "azul",
+      "disposicion": "cuadricula-3",
+      "colorPictogramas": "azul",
+      "pictogramas": [
+        {
+          "texto": "Quiero jugar",
+          "imagen": "img/jugar.webp"
+        },
+        {
+          "texto": "Quiero pintar",
+          "imagen": "img/pintar.webp"
+        },
+        {
+          "texto": "Origami",
+          "imagen": "img/origami.webp"
+        },
+        {
+          "texto": "Taekwondo",
+          "imagen": "img/taekwondo.webp",
+          "alt": "Taekwon-do"
+        },
+        {
+          "texto": "¿Puedo subirme?",
+          "imagen": "img/subir.webp"
+        },
+        {
+          "texto": "Quiero bajarme",
+          "imagen": "img/bajar.webp"
+        },
+        {
+          "texto": "Quiero esperar",
+          "imagen": "img/esperar.webp"
+        },
+        {
+          "texto": "Quiero irme",
+          "imagen": "img/quiero_irme.webp"
+        }
+      ]
+    },
+    {
+      "id": "carros-de-comida",
+      "titulo": "Carros de Comida",
+      "color": "rojo",
+      "disposicion": "cuadricula-3",
+      "colorPictogramas": "rojo",
+      "pictogramas": [
+        {
+          "texto": "Quiero comer",
+          "imagen": "img/alimentos/comer.webp",
+          "tamano": 20
+        },
+        {
+          "texto": "Quiero beber",
+          "imagen": "img/alimentos/beber.webp"
+        },
+        {
+          "texto": "Hamburguesa",
+          "imagen": "img/alimentos/hamburguesa.webp"
+        },
+        {
+          "texto": "Pancho",
+          "imagen": "img/alimentos/pancho.webp"
+        },
+        {
+          "texto": "Pizza",
+          "imagen": "img/alimentos/pizza.webp"
+        },
+        {
+          "texto": "Papas Fritas",
+          "imagen": "img/alimentos/papas-fritas.webp"
+        },
+        {
+          "texto": "Gaseosa",
+          "imagen": "img/alimentos/gaseosa.webp"
+        },
+        {
+          "texto": "Agua",
+          "imagen": "img/alimentos/agua.webp"
+        },
+        {
+          "texto": "Limonada",
+          "imagen": "img/alimentos/limonada.webp"
+        },
+        {
+          "texto": "Helado",
+          "imagen": "img/alimentos/helado.webp"
+        },
+        {
+          "texto": "Sandwich de Pollo",
+          "imagen": "img/alimentos/sandwich_pollo-sf.webp"
+        },
+        {
+          "texto": "Banana",
+          "imagen": "img/alimentos/banana_ia_sf.webp"
+        },
+        {
+          "texto": "Manzana",
+          "imagen": "img/alimentos/manzana.webp"
+        },
+        {
+          "texto": "Pera",
+          "imagen": "img/alimentos/pera.webp"
+        },
+        {
+          "texto": "Naranja",
+          "imagen": "img/alimentos/naranja.webp"
+        },
+        {
+          "texto": "Barra de Cereal",
+          "imagen": "img/alimentos/barra_cereales.webp"
+        },
+        {
+          "texto": "Budín",
+          "imagen": "img/alimentos/budin.webp"
+        }
+      ]
+    },
+    {
+      "id": "ayuda-y-emergencias",
+      "titulo": "Ayuda y Emergencias",
+      "color": "naranja",
+      "disposicion": "cuadricula-3",
+      "colorPictogramas": "naranja",
+      "pictogramas": [
+        {
+          "texto": "NECESITO AYUDA",
+          "imagen": "img/necesidades/ayuda.webp",
+          "alt": "Necesito ayuda",
+          "tamanoTexto": "mediano"
+        },
+        {
+          "texto": "NO NECESITO AYUDA",
+          "imagen": "img/necesidades/no necesito ayuda.webp",
+          "alt": "NO Necesito ayuda",
+          "tamanoTexto": "mediano"
+        },
+        {
+          "texto": "QUIERO IR AL BAÑO",
+          "imagen": "img/necesidades/baños.webp",
+          "alt": "Quiero ir al baño",
+          "tamanoTexto": "mediano"
+        },
+        {
+          "texto": "ESTOY MAL",
+          "imagen": "img/necesidades/estoy mal.webp",
+          "tamanoTexto": "mediano"
+        },
+        {
+          "texto": "ESTOY BIEN",
+          "imagen": "img/necesidades/estoy bien.webp",
+          "tamanoTexto": "mediano"
+        },
+        {
+          "texto": "NECESITO UN MÉDICO",
+          "imagen": "img/necesidades/médico.webp",
+          "alt": "Necesito un médico",
+          "tamanoTexto": "mediano"
+        },
+        {
+          "texto": "NECESITO DESCANSAR",
+          "imagen": "img/necesidades/descansar.webp",
+          "alt": "Necesito descansar",
+          "tamanoTexto": "mediano"
+        }
+      ]
+    }
+  ]
+}

@@ -140,6 +140,44 @@ const TITULO_CONSTRUIR: PorColor = {
   turquesa: 'font-semibold text-base text-teal-700 mb-2 uppercase',
 };
 
+/** Botón de pictograma del tablero del evento (`evento`). */
+const BOTON_EVENTO: PorColor = {
+  indigo:
+    'pictograma-btn flex flex-col items-center gap-2 rounded-xl bg-indigo-500 hover:bg-indigo-600 text-white p-4 shadow-md',
+  azul:
+    'pictograma-btn flex flex-col items-center gap-2 rounded-xl bg-blue-500 hover:bg-blue-600 text-white p-4 shadow-md',
+  amarillo:
+    'pictograma-btn flex flex-col items-center gap-2 rounded-xl bg-yellow-300 hover:bg-yellow-400 text-black p-4 shadow-md',
+  verde:
+    'pictograma-btn flex flex-col items-center gap-2 rounded-xl bg-green-500 hover:bg-green-600 text-white p-4 shadow-md',
+  rosa:
+    'pictograma-btn flex flex-col items-center gap-2 rounded-xl bg-pink-500 hover:bg-pink-600 text-white p-4 shadow-md',
+  rojo:
+    'pictograma-btn flex flex-col items-center gap-2 rounded-xl bg-red-500 hover:bg-red-600 text-white p-4 shadow-md',
+  violeta:
+    'pictograma-btn flex flex-col items-center gap-2 rounded-xl bg-purple-500 hover:bg-purple-600 text-white p-4 shadow-md',
+  naranja:
+    'pictograma-btn flex flex-col items-center gap-2 rounded-xl bg-orange-500 hover:bg-orange-600 text-black p-4 shadow-md',
+  celeste:
+    'pictograma-btn flex flex-col items-center gap-2 rounded-xl bg-cyan-500 hover:bg-cyan-600 text-white p-4 shadow-md',
+  turquesa:
+    'pictograma-btn flex flex-col items-center gap-2 rounded-xl bg-teal-500 hover:bg-teal-600 text-white p-4 shadow-md',
+};
+
+/** Título de sección del tablero del evento. */
+const TITULO_EVENTO: PorColor = {
+  indigo: 'text-base font-semibold text-indigo-700 flex items-center gap-2 mb-2',
+  azul: 'text-base font-semibold text-blue-700 flex items-center gap-2 mb-2',
+  amarillo: 'text-base font-semibold text-yellow-700 flex items-center gap-2 mb-2',
+  verde: 'text-base font-semibold text-green-700 flex items-center gap-2 mb-2',
+  rosa: 'text-base font-semibold text-pink-700 flex items-center gap-2 mb-2',
+  rojo: 'text-base font-semibold text-red-700 flex items-center gap-2 mb-2',
+  violeta: 'text-base font-semibold text-purple-700 flex items-center gap-2 mb-2',
+  naranja: 'text-base font-semibold text-orange-700 flex items-center gap-2 mb-2',
+  celeste: 'text-base font-semibold text-cyan-700 flex items-center gap-2 mb-2',
+  turquesa: 'text-base font-semibold text-teal-700 flex items-center gap-2 mb-2',
+};
+
 /** Ícono de las palabras sin pictograma. */
 const ICONO_PALABRA: PorColor = {
   indigo: 'material-icons-round text-3xl text-indigo-400',
@@ -187,6 +225,11 @@ const GRILLA: Record<Estilo, Record<Disposicion, string>> = {
     'cuadricula-4': 'grid grid-cols-2 sm:grid-cols-4 gap-3',
   },
   construir: {
+    fluida: 'flex flex-wrap gap-2',
+    'cuadricula-3': 'grid grid-cols-2 sm:grid-cols-3 gap-3',
+    'cuadricula-4': 'grid grid-cols-2 sm:grid-cols-4 gap-3',
+  },
+  evento: {
     fluida: 'flex flex-wrap gap-2',
     'cuadricula-3': 'grid grid-cols-2 sm:grid-cols-3 gap-3',
     'cuadricula-4': 'grid grid-cols-2 sm:grid-cols-4 gap-3',
@@ -286,6 +329,16 @@ function crearBoton(p: Pictograma, s: Seccion, genero: Genero, ctx: Contexto): B
       texto,
     );
     boton.append(etiqueta);
+  } else if (ctx.estilo === 'evento') {
+    boton.className = BOTON_EVENTO[color];
+    boton.dataset.texto = texto;
+    if (p.imagen) {
+      boton.append(
+        crearImagen(p.imagen, p.alt ?? texto, `${IMAGEN_POR_TAMANO[tamano]} object-contain`, p.imagenAlternativa, ctx.base),
+      );
+    }
+    etiqueta = el('span', p.tamanoTexto === 'mediano' ? 'text-sm font-medium text-center' : 'text-base text-center', texto);
+    boton.append(etiqueta);
   } else {
     boton.className = ctx.estilo === 'carson' ? BOTON_CARSON[color] : BOTON_CONSTRUIR[color];
     boton.dataset.texto = texto;
@@ -381,8 +434,14 @@ function crearSeccionDesplegable(
 }
 
 function crearSeccionFija(s: Seccion, genero: Genero, ctx: Contexto, variables: BotonVariable[]): HTMLElement {
-  const seccion = el('section', 'mb-6');
-  seccion.append(el('h2', TITULO_CONSTRUIR[s.color], s.titulo));
+  const evento = ctx.estilo === 'evento';
+  const seccion = el('section', evento ? '' : 'mb-6');
+  const titulo = el('h2', (evento ? TITULO_EVENTO : TITULO_CONSTRUIR)[s.color]);
+  if (evento && s.icono?.imagen) {
+    titulo.append(crearImagen(s.icono.imagen, s.icono.alt ?? s.titulo, 'w-8 h-8 object-contain', undefined, ctx.base));
+  }
+  titulo.append(document.createTextNode(s.titulo));
+  seccion.append(titulo);
   const grilla = crearGrilla(s, ctx);
   for (const p of s.pictogramas) {
     const b = crearBoton(p, s, genero, ctx);
@@ -405,7 +464,7 @@ export function dibujarTablero(tablero: Tablero, genero: Genero, base = ''): Tab
   const ctx: Contexto = { estilo: tablero.estilo, base };
   const variables: BotonVariable[] = [];
   const secciones = tablero.secciones.map(s =>
-    tablero.estilo === 'construir'
+    tablero.estilo === 'construir' || tablero.estilo === 'evento'
       ? crearSeccionFija(s, genero, ctx, variables)
       : crearSeccionDesplegable(s, genero, ctx, variables),
   );
